@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-14",
   "source": "curated",
   "races": [
     {
@@ -12,7 +12,7 @@
       "distance": 431,
       "elevationGain": 10732,
       "status": "registration_sold_out",
-      "statusNote": "Roster above the 150 places; waitlist",
+      "statusNote": "Roster 177 for 150 places; waitlist",
       "entry": "qualification",
       "series": null,
       "link": "https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/",
@@ -22,11 +22,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/",
         "https://www.thespinerace.com/roster/montane-winter-spine-spine"
-      ]
+      ],
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "Entries closed; roster over cap (177 vs 150 places)",
+      "checkUrls": [
+        "https://www.thespinerace.com/roster/montane-winter-spine-spine",
+        "https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/"
+      ],
+      "checkNotes": "Roster page shows entrant count vs 150 places; next-edition entries usually open soon after the January race."
     },
     {
       "id": "transgrancanaria-classic",
@@ -38,7 +46,7 @@
       "distance": 126,
       "elevationGain": 6800,
       "status": "registration_sold_out",
-      "statusNote": "Sold out 20 Oct 2026",
+      "statusNote": "Sold out (official news 23 Nov 2026)",
       "entry": "first-come",
       "series": "World Trail Majors",
       "link": "https://transgrancanaria.net/en/",
@@ -50,11 +58,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://8sports.es/trail/2026/10/21/the-north-face-transgrancanaria-agota-los-dorsales-de-la-classic-y-el-kilometro-vertical-el-gigante/",
+        "https://transgrancanaria.net/en/the-north-face-transgrancanaria-2027-sells-out-more-than-three-months-in-advance-and-strengthens-its-commitment-to-sustainability/",
         "https://transgrancanaria.net/en/the-north-face-transgrancanaria-2027-opens-registrations-on-1-july/"
-      ]
+      ],
+      "registrationOpens": "2026-07-01",
+      "registrationCloses": null,
+      "registrationNote": "Opened 1 Jul 2026; Classic sold out 20 Oct 2026",
+      "checkUrls": [
+        "https://transgrancanaria.net/en/",
+        "https://8sports.es/trail/2026/10/21/the-north-face-transgrancanaria-agota-los-dorsales-de-la-classic-y-el-kilometro-vertical-el-gigante/"
+      ],
+      "checkNotes": "Event 22–28 Feb 2027. Registration opens ~1 Jul on transgrancanaria.net (news section); Classic sells out by autumn. Site rate-limits bots (429); use a browser."
     },
     {
       "id": "miut-legend",
@@ -66,7 +82,7 @@
       "distance": 110,
       "elevationGain": 7200,
       "status": "registration_sold_out",
-      "statusNote": "800 spots sold out on day 1; lottery drawn 14 Nov 2026",
+      "statusNote": "Sold out; lottery drawn 14 Nov 2026, waitlist in draw order",
       "entry": "mixed",
       "series": "World Trail Majors",
       "link": "https://miutmadeira.com/miut-legend-ultra-trail-madeira/",
@@ -80,11 +96,20 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://miutmadeira.com/miut-legend-ultra-trail-madeira/",
+        "https://miutmadeira.com/miut/second-phase/",
+        "https://miutmadeira.com/registrations/",
         "https://www.dnoticias.pt/2026/10/13/508881-miut2027-esgota-800-vagas-no-primeiro-dia-e-surpreende-organizacao/"
-      ]
+      ],
+      "registrationOpens": "2026-10-26",
+      "registrationCloses": "2026-11-09",
+      "registrationNote": "Lottery phase (20% of spots) 26 Oct–9 Nov; draw 14 Nov; waitlist by draw order",
+      "checkUrls": [
+        "https://miutmadeira.com/registrations/",
+        "https://miutmadeira.com/miut/second-phase/"
+      ],
+      "checkNotes": "First-come phase opens ~mid-Oct and sells out day 1; free lottery pre-registration late Oct–early Nov, draw mid-Nov, waitlist follows draw order."
     },
     {
       "id": "transvulcania-ultramarathon",
@@ -96,7 +121,7 @@
       "distance": 73,
       "elevationGain": 4350,
       "status": "registration_sold_out",
-      "statusNote": "Sold out; waiting list available",
+      "statusNote": "Sold out; waiting list open",
       "entry": "first-come",
       "series": null,
       "link": "https://transvulcania.com/en/modalities/transvulcania-ultramarathon/",
@@ -108,11 +133,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://transvulcania.com/en/modalities/transvulcania-ultramarathon/",
         "https://www.avaibooksports.com/inscripcion/transvulcania-2027/"
-      ]
+      ],
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "Sold out; join the waiting list via AvaiBook",
+      "checkUrls": [
+        "https://www.avaibooksports.com/inscripcion/transvulcania-2027/",
+        "https://transvulcania.com/en/modalities/transvulcania-ultramarathon/"
+      ],
+      "checkNotes": "Race page shows 'Join the waiting list' buttons when sold out; registration runs on AvaiBook Sports."
     },
     {
       "id": "zegama-aizkorri-marathon",
@@ -124,7 +157,7 @@
       "distance": 42.195,
       "elevationGain": 2736,
       "status": "lottery",
-      "statusNote": "Pre-registration 11–22 Jan 2027; draw 12 Feb",
+      "statusNote": "Pre-registration from 11 Jan 2027; draw 12 Feb",
       "entry": "lottery",
       "series": "Golden Trail World Series",
       "link": "https://www.zegama-aizkorri.com/",
@@ -135,11 +168,19 @@
         "woods",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.zegama-aizkorri.com/",
         "https://carrerasdemontana.com/2026/10/09/zegama-aizkorri-2027-mayayo/"
-      ]
+      ],
+      "registrationOpens": "2027-01-11",
+      "registrationCloses": "2027-01-22",
+      "registrationNote": "Lottery pre-registration 11–22 Jan 2027; draw 12 Feb",
+      "checkUrls": [
+        "https://www.zegama-aizkorri.com/",
+        "https://carrerasdemontana.com/2026/10/09/zegama-aizkorri-2027-mayayo/"
+      ],
+      "checkNotes": "Pre-registration window (mid–late Jan) and draw date (mid-Feb) are announced in the home-page news in Oct."
     },
     {
       "id": "marathon-du-mont-blanc-42k",
@@ -150,8 +191,8 @@
       "startLocation": "Chamonix, France",
       "distance": 42,
       "elevationGain": 2540,
-      "status": "lottery",
-      "statusNote": "Lottery 23–30 Nov 2026, results 7 Dec; some first-come bibs from 18–20 Nov",
+      "status": "registration_sold_out",
+      "statusNote": "Lottery drawn 7 Dec 2026 (~1 in 11); €750 solidarity bibs",
       "entry": "mixed",
       "series": null,
       "link": "https://www.marathonmontblanc.fr/en/races/42km-du-mont-blanc",
@@ -162,11 +203,19 @@
         "woods",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.marathonmontblanc.fr/en/runners/registration",
+        "https://www2.u-trail.com/marathon-du-mont-blanc-certains-traileurs-contestent-le-resultat-du-tirage-au-sort/"
+      ],
+      "registrationOpens": "2026-11-23",
+      "registrationCloses": "2026-11-30",
+      "registrationNote": "Lottery 23–30 Nov; results 7 Dec; pay by 21 Dec; solidarity bibs from 8 Dec",
+      "checkUrls": [
+        "https://www.marathonmontblanc.fr/en/runners/registration",
         "https://www.marathonmontblanc.fr/en/races/42km-du-mont-blanc"
-      ]
+      ],
+      "checkNotes": "Registration page lists the Nov phases (residents, train/bus first-come, then lottery) and early-Dec results; solidarity bibs go on sale the day after the draw."
     },
     {
       "id": "dolomyths-run-skyrace",
@@ -177,8 +226,8 @@
       "startLocation": "Canazei, Italy",
       "distance": 22,
       "elevationGain": 1750,
-      "status": "unknown",
-      "statusNote": "2027 opening not stated; max 800 runners",
+      "status": "available_soon",
+      "statusNote": "Opens 9 Jan 2027, 17:00; max 800 runners",
       "entry": "first-come",
       "series": null,
       "link": "https://dolomythsrun.it/en/sky.html",
@@ -188,11 +237,19 @@
         "singleTrack",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://dolomythsrun.it/en/home.html",
-        "https://dolomythsrun.it/en/sky.html"
-      ]
+        "https://dolomythsrun.it/en/sky.html",
+        "https://dolomythsrun.it/en/home.html"
+      ],
+      "registrationOpens": "2027-01-09",
+      "registrationCloses": "2027-07-05",
+      "registrationNote": "Online entries 9 Jan (17:00) – 5 Jul 2027, first-come",
+      "checkUrls": [
+        "https://dolomythsrun.it/en/sky.html",
+        "https://dolomythsrun.it/en/home.html"
+      ],
+      "checkNotes": "SkyRace page states the online entry opening (early Jan, 17:00) and online close (a week before race); usually sells out fast."
     },
     {
       "id": "grossglockner-ultra-trail-110",
@@ -204,7 +261,7 @@
       "distance": 110,
       "elevationGain": 6500,
       "status": "registration_open",
-      "statusNote": "Needs ≥3 ITRA points qualifier; from €209",
+      "statusNote": "Needs ≥3 ITRA points qualifier; fee rises in steps to €259",
       "entry": "qualification",
       "series": null,
       "link": "https://www.ultratrail.at/en/distances/grossglockner-ultra-trail",
@@ -216,11 +273,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.ultratrail.at/en/distances/grossglockner-ultra-trail",
         "https://registration.datasport.com/en/the-north-face-grossglockner-ultra-trail-2027"
-      ]
+      ],
+      "registrationOpens": null,
+      "registrationCloses": "2027-07-22",
+      "registrationNote": "Open via Datasport until 22 Jul 2027 (500 cap); €209 tier ended 1 Dec",
+      "checkUrls": [
+        "https://registration.datasport.com/en/the-north-face-grossglockner-ultra-trail-2027",
+        "https://www.ultratrail.at/en/distances/grossglockner-ultra-trail"
+      ],
+      "checkNotes": "Distance page lists price tiers, cap (500) and deadline; Datasport shows whether places remain."
     },
     {
       "id": "lakeland-100",
@@ -243,23 +308,30 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://lakeland100.com/enter-the-event/",
         "https://lakeland100.com/thelakeland50100/"
-      ]
+      ],
+      "registrationOpens": "2026-09-01",
+      "registrationCloses": "2026-09-03",
+      "registrationNote": "48 h ballot from 1 Sep 2026; notified by 5 Sep; no waiting list",
+      "checkUrls": [
+        "https://lakeland100.com/enter-the-event/"
+      ],
+      "checkNotes": "Entry page announces the 48 h ballot (opens 1 Sep, 09:00) and charity entries (from ~8 Sep); 2028 info expected summer 2027."
     },
     {
       "id": "skyrace-comapedrosa",
       "event": "Comapedrosa Mountain Festival",
       "race": "Skyrace Comapedrosa 24K",
       "startDate": "2027-07-25",
-      "dateNote": "Date per XTERRA listing; not yet on organiser site",
+      "dateNote": "Festival 24–25 Jul 2027; Skyrace on Sunday",
       "startLocation": "Arinsal, Andorra",
       "distance": 24,
       "elevationGain": 2375,
-      "status": "unknown",
-      "statusNote": "2027 entries not open yet; date TBA",
+      "status": "registration_open",
+      "statusNote": "Open since 20 Nov 2026; from €36 until end Jan",
       "entry": null,
       "series": "XTERRA Trail Run World Series",
       "link": "https://skyracecomapedrosa.com/en/festival-eng",
@@ -269,11 +341,19 @@
         "singleTrack",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://xterraplanet.com/event/xterra-skyrace-comapedrosa",
-        "https://skyracecomapedrosa.com/en/festival-eng"
-      ]
+        "https://carrerasdemontana.com/2026/11/21/comapedrosa-2027-mayayo/",
+        "https://xterraplanet.com/event/xterra-skyrace-comapedrosa"
+      ],
+      "registrationOpens": "2026-11-20",
+      "registrationCloses": "2027-07-21",
+      "registrationNote": "Open 20 Nov 2026 – 21 Jul 2027 (RockTheSport), subject to availability",
+      "checkUrls": [
+        "https://skyracecomapedrosa.com/en/races/",
+        "https://xterraplanet.com/event/xterra-skyrace-comapedrosa"
+      ],
+      "checkNotes": "Entries open ~20 Nov on RockTheSport (linked from skyracecomapedrosa.com); price tiers rise from Feb. Organiser site still showed 2026 info on 14 Dec."
     },
     {
       "id": "sierre-zinal",
@@ -296,11 +376,125 @@
         "woods",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://www.sierre-zinal.com/en/faq-410.html",
-        "https://www.sierre-zinal.com/en/inscription-411.html"
-      ]
+        "https://www.sierre-zinal.com/en/inscription-411.html",
+        "https://www.sierre-zinal.com/en/faq-410.html"
+      ],
+      "registrationOpens": "2027-04-02",
+      "registrationCloses": "2027-04-02",
+      "registrationNote": "One-afternoon window 2 Apr; results by email 3 Apr; packages from 2 Mar",
+      "checkUrls": [
+        "https://www.sierre-zinal.com/en/inscription-411.html",
+        "https://www.sierre-zinal.com/en/faq-410.html"
+      ],
+      "checkNotes": "Registration page gives the early-April 6-hour window and lottery results next day; package entries open a month earlier."
+    },
+    {
+      "id": "echappee-belle-integrale",
+      "event": "L'Échappée Belle",
+      "race": "L'Intégrale",
+      "startDate": "2027-08-20",
+      "dateNote": "Festival 19–22 Aug 2027; Intégrale starts Fri 05:00, Vizille",
+      "startLocation": "Vizille, France",
+      "distance": 150,
+      "elevationGain": 11200,
+      "status": "available_soon",
+      "statusNote": "Opens 14 Jan 2027",
+      "entry": "first-come",
+      "series": null,
+      "link": "https://www.lechappeebelledonne.com/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "singleTrack",
+        "hikingTrail",
+        "woods",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.lechappeebelledonne.com/",
+        "https://www.lechappeebelledonne.com/lechappee-belle-integrale/"
+      ],
+      "registrationOpens": "2027-01-14",
+      "registrationCloses": null,
+      "registrationNote": "First-come opening 14 Jan 2027",
+      "checkUrls": [
+        "https://www.lechappeebelledonne.com/inscription/",
+        "https://www.lechappeebelledonne.com/"
+      ],
+      "checkNotes": "Home page banner gives the mid-Jan opening date; Intégrale page has start time and date."
+    },
+    {
+      "id": "grand-raid-pyrenees-ultra",
+      "event": "Grand Raid des Pyrénées",
+      "race": "Ultra Tour 160",
+      "startDate": "2027-08-20",
+      "dateNote": "Event 18–22 Aug 2027; Ultra Tour starts Fri 05:00",
+      "startLocation": "Vielle-Aure, France",
+      "distance": 160,
+      "elevationGain": 10000,
+      "status": "lottery",
+      "statusNote": "Lottery pre-registration opens late Jan 2027",
+      "entry": "lottery",
+      "series": null,
+      "link": "https://www.grandraidpyrenees.com/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "singleTrack",
+        "hikingTrail",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.grandraidpyrenees.com/"
+      ],
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "Lottery pre-reg opens end of Jan 2027 (exact dates TBA); 1,000 places",
+      "checkUrls": [
+        "https://www.grandraidpyrenees.com/"
+      ],
+      "checkNotes": "Home page lists edition dates, programme and lottery pre-registration timing (late Jan); draw follows a few weeks later."
+    },
+    {
+      "id": "matterhorn-ultraks-49k",
+      "event": "Matterhorn Ultraks",
+      "race": "Sky 49K",
+      "startDate": "2027-08-21",
+      "dateNote": "Event 20–22 Aug 2027; Sky runs Saturday 07:00",
+      "startLocation": "Zermatt, Switzerland",
+      "distance": 49,
+      "elevationGain": 3600,
+      "status": "registration_open",
+      "statusNote": "2027 entries open on GoActive; deadline 19 Aug 2027",
+      "entry": "first-come",
+      "series": null,
+      "link": "https://www.matterhorn-ultraks.ch/home",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "singleTrack",
+        "hikingTrail",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.matterhorn-ultraks.ch/en/races/sky",
+        "https://www.goactive.ch/event/trek-matterhorn-ultraks-2027-143/competition/388"
+      ],
+      "registrationOpens": null,
+      "registrationCloses": "2027-08-19",
+      "registrationNote": "First-come on GoActive until 19 Aug 2027; 2026 sold out",
+      "checkUrls": [
+        "https://www.goactive.ch/event/trek-matterhorn-ultraks-2027-143/competition/388",
+        "https://www.matterhorn-ultraks.ch/en/races/sky"
+      ],
+      "checkNotes": "Registration and start list on GoActive (linked from the Sky race page); opening date not stated. Watch for sold-out, as 2026 filled."
     },
     {
       "id": "dragons-back-race",
@@ -312,7 +506,7 @@
       "distance": 380,
       "elevationGain": 16400,
       "status": "registration_open",
-      "statusNote": "Limited places; £2,095",
+      "statusNote": "Limited places; £2,095 (£400 deposit)",
       "entry": "first-come",
       "series": null,
       "link": "https://www.dragonsbackrace.com/enter-1",
@@ -323,23 +517,30 @@
         "hikingTrail",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://www.dragonsbackrace.com/home",
+        "https://www.dragonsbackrace.com/enter-1",
+        "https://www.dragonsbackrace.com/home"
+      ],
+      "registrationOpens": "2026-09-28",
+      "registrationCloses": null,
+      "registrationNote": "Standard entry from 28 Sep 2026; limited places, first-come",
+      "checkUrls": [
         "https://www.dragonsbackrace.com/enter-1"
-      ]
+      ],
+      "checkNotes": "Enter page shows 'ENTRIES ARE OPEN / Limited places' and price; watch for sold-out or waitlist wording."
     },
     {
       "id": "tor-des-glaciers-450",
       "event": "Tor des Glaciers",
       "race": "TOR450",
       "startDate": "2027-09-10",
-      "dateNote": "Date per Finishers",
+      "dateNote": "10–18 Sep 2027; start Fri 20:00, 200 bibs",
       "startLocation": "Courmayeur, Italy",
       "distance": 450,
       "elevationGain": 32000,
-      "status": "unknown",
-      "statusNote": "2027 entry not published; requires a TOR330 finish under 130 h",
+      "status": "available_soon",
+      "statusNote": "Entries 1–15 Mar 2027; needs TOR330 finish under 130 h",
       "entry": "qualification",
       "series": null,
       "link": "https://torxtrail.com/tor450-tor-des-glaciers/",
@@ -351,10 +552,18 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://www.finishers.com/en/event/tor-des-geants"
-      ]
+        "https://torxtrail.com/tor450-tor-des-glaciers/"
+      ],
+      "registrationOpens": "2027-03-01",
+      "registrationCloses": "2027-03-15",
+      "registrationNote": "Qualified entry 1–15 Mar 2027 or until 200 spots fill",
+      "checkUrls": [
+        "https://torxtrail.com/tor450-tor-des-glaciers/",
+        "https://experience.torxtrail.com"
+      ],
+      "checkNotes": "Race page 'REGISTRATIONS' section lists the March window on experience.torxtrail.com. Site 403s bots; open in a browser."
     },
     {
       "id": "jungfrau-marathon",
@@ -376,23 +585,30 @@
         "hikingTrail",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.jungfrau-marathon.ch/en/",
         "https://www.jungfrau-marathon.ch/en/Course.html"
-      ]
+      ],
+      "registrationOpens": "2027-02-14",
+      "registrationCloses": null,
+      "registrationNote": "Online registration opens 14 Feb 2027, 08:00 local; first-come",
+      "checkUrls": [
+        "https://www.jungfrau-marathon.ch/en/"
+      ],
+      "checkNotes": "Home page states the mid-Feb opening time; usually sells out within days."
     },
     {
       "id": "tor-des-geants-330",
       "event": "Tor des Géants",
       "race": "TOR330",
       "startDate": "2027-09-12",
-      "dateNote": "Date per Finishers / u-Trail",
+      "dateNote": "12–18 Sep 2027 (official)",
       "startLocation": "Courmayeur, Italy",
       "distance": 330,
       "elevationGain": 24000,
       "status": "lottery",
-      "statusNote": "Draw usually 1–14 Feb; 2027 window not yet published",
+      "statusNote": "Pre-registration 1–14 Feb 2027; selection by 28 Feb",
       "entry": "mixed",
       "series": null,
       "link": "https://torxtrail.com/tor330-tor-des-geants/",
@@ -405,11 +621,18 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://www.finishers.com/en/event/tor-des-geants",
-        "https://www2.u-trail.com/?p=572386"
-      ]
+        "https://torxtrail.com/tor330-tor-des-geants/"
+      ],
+      "registrationOpens": "2027-02-01",
+      "registrationCloses": "2027-02-14",
+      "registrationNote": "Lottery pre-reg 1–14 Feb; selection by 28 Feb; entry 1–15 Mar; 2026 finishers 11–28 Jan",
+      "checkUrls": [
+        "https://torxtrail.com/tor330-tor-des-geants/",
+        "https://experience.torxtrail.com"
+      ],
+      "checkNotes": "Race page 'REGISTRATIONS' section lists finisher window (Jan), pre-registration (1–14 Feb), selection and March entry. Site 403s bots; open in a browser."
     },
     {
       "id": "transalpine-run",
@@ -420,8 +643,8 @@
       "startLocation": "Lenzerheide, Switzerland",
       "distance": 250,
       "elevationGain": 15000,
-      "status": "available_soon",
-      "statusNote": "Opening date TBA (2026 opened 2 Dec)",
+      "status": "registration_open",
+      "statusNote": "Opened 2 Dec 2026; solo €1,650, team €2,990",
       "entry": "first-come",
       "series": null,
       "link": "https://www.transalpine-run.com/en/",
@@ -433,11 +656,19 @@
         "woods",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://www.transalpine-run.com/en/",
-        "https://www.finishers.com/en/event/transalpine-run"
-      ]
+        "https://www.transalpine-run.com/en/registration/",
+        "https://trail-magazin.de/ticker-transalpine-run-2027-anmeldestart/"
+      ],
+      "registrationOpens": "2026-12-02",
+      "registrationCloses": null,
+      "registrationNote": "First-come since 2 Dec 2026; TAR solo/team, RUN4 and RUN2 options",
+      "checkUrls": [
+        "https://www.transalpine-run.com/en/registration/",
+        "https://www.transalpine-run.com/en/"
+      ],
+      "checkNotes": "Registration opens early Dec; registration page lists categories and prices. Site 403s bots; open in a browser."
     },
     {
       "id": "ultra-pirineu-100k",
@@ -448,8 +679,8 @@
       "startLocation": "Bagà, Spain",
       "distance": 100,
       "elevationGain": 6600,
-      "status": "unknown",
-      "statusNote": "Ex-finisher entry sold out; general opening TBA (2026: 9 Dec)",
+      "status": "available_soon",
+      "statusNote": "General opening 15 Dec 2026, 10:00 CET",
       "entry": "first-come",
       "series": null,
       "link": "https://ultrapirineu.com/en/races/ultra/",
@@ -462,11 +693,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://ultrapirineu.com/en/faq/",
-        "https://werun.world/course/salomon-ultra-pirineu/"
-      ]
+        "https://ultrapirineu.com/en/registration/",
+        "https://ultrapirineu.com/en/races/ultra-pirineu-100k/"
+      ],
+      "registrationOpens": "2026-12-15",
+      "registrationCloses": null,
+      "registrationNote": "General opening 15 Dec 2026 10:00; 400 ex-finisher bibs went in Oct",
+      "checkUrls": [
+        "https://ultrapirineu.com/en/registration/",
+        "https://inscriptions.ultrapirineu.com/en/ultra"
+      ],
+      "checkNotes": "Registration page lists per-race opening dates (100K first, mid-Dec); sells out in weeks, no waitlist. Site 429s bots; open in a browser."
     },
     {
       "id": "templiers-grand-trail",
@@ -490,11 +729,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.festivaldestempliers.com/",
-        "https://www.festivaldestempliers.com/infos-pratiques/"
-      ]
+        "https://www.festivaldestempliers.com/actualites"
+      ],
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "TBA; 2026 opened 19 Jan with pre-queue (locals 15 Jan)",
+      "checkUrls": [
+        "https://www.festivaldestempliers.com/actualites",
+        "https://www.festivaldestempliers.com/"
+      ],
+      "checkNotes": "Opening announced in the news section, typically Dec–Jan; past openings 16 Dec 2023 and 19 Jan 2026. Fills within about an hour."
     },
     {
       "id": "swiss-peaks-380",
@@ -519,38 +766,19 @@
         "nightTime",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
-        "https://www.finishers.com/en/event/swisspeaks-trail",
-        "https://www.runthealps.com/races/swiss-peaks-trail/"
-      ]
-    },
-    {
-      "id": "matterhorn-ultraks-49k",
-      "event": "Matterhorn Ultraks",
-      "race": "Sky 49K",
-      "startDate": null,
-      "dateNote": "Likely 21 Aug 2027 (tourism listings; not official)",
-      "startLocation": "Zermatt, Switzerland",
-      "distance": 49,
-      "elevationGain": 3600,
-      "status": "unknown",
-      "statusNote": "2027 registration not announced; 2026 sold out",
-      "entry": "first-come",
-      "series": null,
-      "link": "https://www.matterhorn-ultraks.ch/home",
-      "terrain": [
-        "mountain",
-        "highAltitude",
-        "singleTrack",
-        "hikingTrail",
-        "dayTime"
+        "https://fr.milesrepublic.com/event/swiss-peaks-13253",
+        "https://www.finishers.com/en/event/swisspeaks-trail"
       ],
-      "lastChecked": "2026-11-16",
-      "sources": [
-        "https://www.matterhorn-ultraks.ch/home",
-        "https://www.myswitzerland.com/en/experiences/events/trek-matterhorn-ultraks/"
-      ]
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "TBA; 2026 entries opened 9 Nov 2025",
+      "checkUrls": [
+        "https://www.swisspeaks.ch/",
+        "https://www.finishers.com/en/event/swisspeaks-trail"
+      ],
+      "checkNotes": "Official site sits behind a bot-check page (couldn't read on 14 Dec); open manually. 2026 entries opened early Nov."
     },
     {
       "id": "trofeo-kima",
@@ -572,68 +800,19 @@
         "singleTrack",
         "dayTime"
       ],
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-14",
       "sources": [
         "https://www.trofeokima.org/?lang=en",
         "https://www.trofeokima.org/rules/?lang=en"
-      ]
-    },
-    {
-      "id": "echappee-belle-integrale",
-      "event": "L'Échappée Belle",
-      "race": "L'Intégrale",
-      "startDate": null,
-      "dateNote": "Expected late Aug 2027",
-      "startLocation": "Vizille, France",
-      "distance": 150,
-      "elevationGain": 11200,
-      "status": "unknown",
-      "statusNote": "2027 opening TBA (2026 opened 13 Jan, first-come)",
-      "entry": "first-come",
-      "series": null,
-      "link": "https://www.lechappeebelledonne.com/",
-      "terrain": [
-        "mountain",
-        "highAltitude",
-        "singleTrack",
-        "hikingTrail",
-        "woods",
-        "nightTime",
-        "dayTime"
       ],
-      "lastChecked": "2026-11-16",
-      "sources": [
-        "https://www.lechappeebelledonne.com/",
-        "https://www.trails-de-france.fr/trail/echappee-belle/"
-      ]
-    },
-    {
-      "id": "grand-raid-pyrenees-ultra",
-      "event": "Grand Raid des Pyrénées",
-      "race": "Ultra Tour 160",
-      "startDate": null,
-      "dateNote": "20th edition; expected late Aug 2027",
-      "startLocation": "Vielle-Aure, France",
-      "distance": 160,
-      "elevationGain": 10000,
-      "status": "unknown",
-      "statusNote": "2027 pre-registration TBA (usually mid-Jan, then a draw)",
-      "entry": "lottery",
-      "series": null,
-      "link": "https://www.grandraidpyrenees.com/",
-      "terrain": [
-        "mountain",
-        "highAltitude",
-        "singleTrack",
-        "hikingTrail",
-        "nightTime",
-        "dayTime"
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "TBA; selection-based applications, max 300–400 runners",
+      "checkUrls": [
+        "https://www.trofeokima.org/?lang=en",
+        "https://www.trofeokima.org/rules/?lang=en"
       ],
-      "lastChecked": "2026-11-16",
-      "sources": [
-        "https://www.grandraidpyrenees.com/",
-        "https://running.life/fr/evenement/grand-raid-des-pyrenees"
-      ]
+      "checkNotes": "Biennial (even years); application/selection details appear on the site in the race year's spring."
     }
   ]
 }
