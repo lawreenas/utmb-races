@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T19:30:24Z",
+  "updatedAt": "2026-12-14T13:27:49Z",
   "source": "snapshot",
   "races": [
     {
@@ -36,6 +36,19 @@
         "singleTrack",
         "dayTime"
       ]
+    },
+    {
+      "id": 327,
+      "startDate": "26th June 2027",
+      "name": "Western States® 100-Mile Endurance Run - Western States 100-Mile Endurance Run",
+      "startLocation": "Olympic Valley, United States of America",
+      "status": null,
+      "distance": "162.20",
+      "elevationGain": 5790,
+      "runningStones": 4,
+      "category": "100m",
+      "link": "https://www.wser.org/",
+      "playgrounds": []
     },
     {
       "id": 669,
@@ -157,10 +170,10 @@
       "id": 1022,
       "startDate": "1st May 2027",
       "name": "Oh Meu Deus by UTMB - Oh Meu Deus 100K",
-      "startLocation": "Seia, Portugal",
+      "startLocation": "Guarda, Portugal",
       "status": "registration_open",
-      "distance": 94,
-      "elevationGain": 5300,
+      "distance": 103,
+      "elevationGain": 4400,
       "runningStones": 3,
       "category": "100k",
       "link": "https://ohmeudeus.utmb.world/races/omd100k",
@@ -243,24 +256,6 @@
         "hill",
         "singleTrack",
         "woods"
-      ]
-    },
-    {
-      "id": 1326,
-      "startDate": "14th November 2026",
-      "name": "TransLantau by UTMB - TransLantau50",
-      "startLocation": "Mui Wo River Silver Garden, Hong Kong, China",
-      "status": "registration_sold_out",
-      "distance": 45,
-      "elevationGain": 2500,
-      "runningStones": 2,
-      "category": "50k",
-      "link": "https://translantau.utmb.world/races/tl50",
-      "playgrounds": [
-        "hikingTrail",
-        "dayTime",
-        "hill",
-        "beach"
       ]
     },
     {
@@ -362,32 +357,13 @@
       ]
     },
     {
-      "id": 1673,
-      "startDate": "13th November 2026",
-      "name": "TransLantau by UTMB - TransLantau100",
-      "startLocation": "Mui Wo River Silver Garden, Hong Kong, China",
-      "status": "registration_open",
-      "distance": 104,
-      "elevationGain": 4500,
-      "runningStones": 3,
-      "category": "100k",
-      "link": "https://translantau.utmb.world/races/tl100",
-      "playgrounds": [
-        "hikingTrail",
-        "coastalPath",
-        "hill",
-        "beach",
-        "nightTime"
-      ]
-    },
-    {
       "id": 1682,
       "startDate": "5th June 2027",
       "name": "mozart 100 by UTMB - mozart Ultra",
-      "startLocation": "St. Gilgen, Austria",
+      "startLocation": "Strobl, Austria",
       "status": "registration_open",
       "distance": 84,
-      "elevationGain": 4800,
+      "elevationGain": 4400,
       "runningStones": 3,
       "category": "100k",
       "link": "https://mozart.utmb.world/races/mozartultra",
@@ -417,10 +393,10 @@
       "id": 1858,
       "startDate": "30th April 2027",
       "name": "Oh Meu Deus by UTMB - Oh Meu Deus 100M",
-      "startLocation": "To be defined, Portugal",
+      "startLocation": "Guarda, Portugal",
       "status": "registration_open",
-      "distance": 167,
-      "elevationGain": 8900,
+      "distance": 158,
+      "elevationGain": 6700,
       "runningStones": 4,
       "category": "100m",
       "link": "https://ohmeudeus.utmb.world/races/omd100m",
@@ -482,6 +458,24 @@
       ]
     },
     {
+      "id": 2452,
+      "startDate": "8th October 2027",
+      "name": "Kodiak Ultra Marathons by UTMB - 100M",
+      "startLocation": "Rim Nordic Ski Area, United States of America",
+      "status": "registration_open",
+      "distance": 100.1,
+      "elevationGain": 16000,
+      "runningStones": 8,
+      "category": "100m",
+      "link": "https://kodiak.utmb.world/races/100M",
+      "playgrounds": [
+        "hikingTrail",
+        "highAltitude",
+        "mountain",
+        "nightTime"
+      ]
+    },
+    {
       "id": 2533,
       "startDate": "23rd April 2027",
       "name": "Pieniny by UTMB - Niepokorny Mnich",
@@ -508,8 +502,8 @@
       "name": "Arc Of Attrition by UTMB - Arc 100M",
       "startLocation": "Coverack, United Kingdom",
       "status": "registration_open",
-      "distance": 174,
-      "elevationGain": 5507,
+      "distance": 174.4,
+      "elevationGain": 5534,
       "runningStones": 4,
       "category": "100m",
       "link": "https://arcofattrition.utmb.world/races/Arc100M",
@@ -779,24 +773,6 @@
       ]
     },
     {
-      "id": 6789,
-      "startDate": "15th November 2026",
-      "name": "TransLantau by UTMB - TransLantau25",
-      "startLocation": "Mui Wo River Silver Garden, Hong Kong, China",
-      "status": "registration_sold_out",
-      "distance": 27,
-      "elevationGain": 1100,
-      "runningStones": 1,
-      "category": "20k",
-      "link": "https://translantau.utmb.world/races/tl25",
-      "playgrounds": [
-        "hikingTrail",
-        "coastalPath",
-        "hill",
-        "beach"
-      ]
-    },
-    {
       "id": 8817,
       "startDate": "5th June 2027",
       "name": "mozart 100 by UTMB - mozart Marathon",
@@ -961,11 +937,11 @@
       "name": "Arc Of Attrition by UTMB - Arc 100K",
       "startLocation": "Land's End, United Kingdom",
       "status": "registration_sold_out",
-      "distance": 82.7,
-      "elevationGain": 2708,
+      "distance": 83.8,
+      "elevationGain": 2738,
       "runningStones": 3,
       "category": "100k",
-      "link": "https://arcofattrition.utmb.world/races/Arc100k",
+      "link": "https://arcofattrition.utmb.world/races/Arc100K",
       "playgrounds": [
         "coastalPath",
         "beach",
@@ -977,7 +953,7 @@
       "startDate": "5th June 2027",
       "name": "mozart 100 by UTMB - mozart Half Marathon",
       "startLocation": "Koppl, Austria",
-      "status": "registration_open",
+      "status": "registration_sold_out",
       "distance": 28,
       "elevationGain": 1100,
       "runningStones": 1,
@@ -1046,7 +1022,7 @@
       "startLocation": "Loriga, Portugal",
       "status": "registration_open",
       "distance": 52,
-      "elevationGain": 2900,
+      "elevationGain": 3000,
       "runningStones": 2,
       "category": "50k",
       "link": "https://ohmeudeus.utmb.world/races/omd50k",
@@ -1210,6 +1186,44 @@
       ]
     },
     {
+      "id": 18647,
+      "startDate": "18th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - BLED 80 KM",
+      "startLocation": "Bled, Slovenia",
+      "status": "registration_open",
+      "distance": 80,
+      "elevationGain": 3866,
+      "runningStones": 3,
+      "category": "100k",
+      "link": "https://julianalps.utmb.world/races/80K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods",
+        "road"
+      ]
+    },
+    {
+      "id": 18649,
+      "startDate": "17th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - I FEEL SLOVENIA 120 KM",
+      "startLocation": "Bohinjska Bistrica, Slovenia",
+      "status": "registration_open",
+      "distance": 120,
+      "elevationGain": 5700,
+      "runningStones": 4,
+      "category": "100m",
+      "link": "https://julianalps.utmb.world/races/120K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods",
+        "road"
+      ]
+    },
+    {
       "id": 19027,
       "startDate": "4th September 2027",
       "name": "Malaysia Ultra-Trail by UTMB - MYULTRA13",
@@ -1290,7 +1304,7 @@
       "startDate": "4th April 2027",
       "name": "Istria 100 by UTMB®️  - 21K",
       "startLocation": "Grožnjan , Croatia",
-      "status": "registration_open",
+      "status": "registration_sold_out",
       "distance": 21.5,
       "elevationGain": 157,
       "runningStones": 1,
@@ -1441,6 +1455,82 @@
       ]
     },
     {
+      "id": 24705,
+      "startDate": "17th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - KARAVANKE 50 KM",
+      "startLocation": "Žirovnica, Slovenia",
+      "status": "registration_open",
+      "distance": 55,
+      "elevationGain": 2828,
+      "runningStones": 2,
+      "category": "50k",
+      "link": "https://julianalps.utmb.world/races/50K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods",
+        "road"
+      ]
+    },
+    {
+      "id": 24707,
+      "startDate": "19th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - KRANJSKA GORA 25 KM",
+      "startLocation": "Kranjska Gora, Slovenia",
+      "status": "registration_open",
+      "distance": 25,
+      "elevationGain": 1090,
+      "runningStones": 1,
+      "category": "20k",
+      "link": "https://julianalps.utmb.world/races/25K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods",
+        "road"
+      ]
+    },
+    {
+      "id": 24709,
+      "startDate": "19th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - INTERSPORT 15 KM",
+      "startLocation": "Kranjska Gora, Slovenia",
+      "status": "registration_open",
+      "distance": 17,
+      "elevationGain": 583,
+      "runningStones": 1,
+      "category": "20k",
+      "link": "https://julianalps.utmb.world/races/15K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods",
+        "road"
+      ]
+    },
+    {
+      "id": 24711,
+      "startDate": "19th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - VITRANC 10 KM",
+      "startLocation": "Kranjska Gora, Slovenia",
+      "status": "registration_open",
+      "distance": 11,
+      "elevationGain": 329,
+      "runningStones": null,
+      "category": null,
+      "link": "https://julianalps.utmb.world/races/10K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods",
+        "road"
+      ]
+    },
+    {
       "id": 24825,
       "startDate": "24th July 2027",
       "name": "Bucovina Ultra Rocks by UTMB - FOUR SUMMITS",
@@ -1545,8 +1635,8 @@
       "name": "Chiangmai Thailand by UTMB® - SUTHEP 20-DAY",
       "startLocation": "Chiang Mai PAO Park, Thailand",
       "status": "registration_closed",
-      "distance": 26,
-      "elevationGain": 1100,
+      "distance": 28,
+      "elevationGain": 1200,
       "runningStones": 2,
       "category": "20k",
       "link": "https://chiangmai.utmb.world/races/SUTHEP20-DAY",
@@ -1560,8 +1650,8 @@
       "name": "Chiangmai Thailand by UTMB® - HMONG 50-DAY",
       "startLocation": "Chiang Mai PAO Park, Thailand",
       "status": "registration_closed",
-      "distance": 63,
-      "elevationGain": 3000,
+      "distance": 60,
+      "elevationGain": 3100,
       "runningStones": 4,
       "category": "50k",
       "link": "https://chiangmai.utmb.world/races/HMONG50-DAY",
@@ -1575,8 +1665,8 @@
       "name": "Chiangmai Thailand by UTMB® - ELEPHANT 100",
       "startLocation": "Wat Nhong Bua Noi, Thailand",
       "status": "registration_closed",
-      "distance": 100,
-      "elevationGain": 5500,
+      "distance": 94,
+      "elevationGain": 5320,
       "runningStones": 6,
       "category": "100k",
       "link": "https://chiangmai.utmb.world/races/ELEPHANT100",
@@ -1590,8 +1680,8 @@
       "name": "Chiangmai Thailand by UTMB® - CHIANG DAO 160",
       "startLocation": "Wat Tham Chiang Dao, Thailand",
       "status": "registration_closed",
-      "distance": 173,
-      "elevationGain": 9800,
+      "distance": 167,
+      "elevationGain": 9970,
       "runningStones": 8,
       "category": "100m",
       "link": "https://chiangmai.utmb.world/races/CHIANGDAO160",
@@ -1749,6 +1839,36 @@
       ]
     },
     {
+      "id": 29667,
+      "startDate": "9th October 2027",
+      "name": "Kodiak Ultra Marathons by UTMB - 100K",
+      "startLocation": "The Village of Big Bear Lake, United States of America",
+      "status": "registration_open",
+      "distance": 101.1,
+      "elevationGain": 3143,
+      "runningStones": 6,
+      "category": "100k",
+      "link": "https://kodiak.utmb.world/races/100K",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
+      "id": 29668,
+      "startDate": "10th October 2027",
+      "name": "Kodiak Ultra Marathons by UTMB - 21K",
+      "startLocation": "The Village of Big Bear Lake, United States of America",
+      "status": "registration_open",
+      "distance": 13.5,
+      "elevationGain": 2226,
+      "runningStones": 2,
+      "category": "20k",
+      "link": "https://kodiak.utmb.world/races/21K",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
       "id": 29669,
       "startDate": "20th March 2027",
       "name": "Chianti Ultra Trail by UTMB® - Ultra Trail Chianti Castles",
@@ -1870,7 +1990,7 @@
       "startDate": "10th September 2027",
       "name": "Wildstrubel by UTMB - Wild 110 Crans-Montana",
       "startLocation": "Crans-Montana, Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 113,
       "elevationGain": 6600,
       "runningStones": 8,
@@ -1939,7 +2059,7 @@
       "startDate": "14th July 2027",
       "name": "Eiger Ultra Trail® by UTMB - E250 - UNESCO Trail ",
       "startLocation": "Grindelwald, Switzerland",
-      "status": "registration_open",
+      "status": "registration_sold_out",
       "distance": 261,
       "elevationGain": 18000,
       "runningStones": null,
@@ -1961,7 +2081,7 @@
       "startDate": "11th September 2027",
       "name": "Wildstrubel by UTMB - Wild 55 Adelboden",
       "startLocation": "Adelboden, Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 55,
       "elevationGain": 3300,
       "runningStones": 4,
@@ -1981,7 +2101,7 @@
       "startDate": "12th September 2027",
       "name": "Wildstrubel by UTMB - Wild 25 Leukerbad",
       "startLocation": "Leukerbad, Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 26,
       "elevationGain": 1200,
       "runningStones": 2,
@@ -2208,7 +2328,7 @@
       "startDate": "30th May 2027",
       "name": "Mountain Ultra Trail by UTMB® - MUT Challenge by UTMB",
       "startLocation": "George, South Africa",
-      "status": "registration_open",
+      "status": "registration_sold_out",
       "distance": 25,
       "elevationGain": 1043,
       "runningStones": 1,
@@ -2225,78 +2345,18 @@
       ]
     },
     {
-      "id": 33948,
-      "startDate": "27th November 2026",
-      "name": "Ultra-Trail Kosciuszko by UTMB - KosciMiler",
-      "startLocation": "Banjo Patterson Park, Jindabyne, Australia",
-      "status": "registration_sold_out",
-      "distance": 160.5,
-      "elevationGain": 4731,
+      "id": 33800,
+      "startDate": "9th October 2027",
+      "name": "Kodiak Ultra Marathons by UTMB - 50K",
+      "startLocation": "The Village of Big Bear Lake, United States of America",
+      "status": "registration_open",
+      "distance": 49,
+      "elevationGain": 1364,
       "runningStones": 4,
-      "category": "100m",
-      "link": "https://kosciuszko.utmb.world/races/kosci-miler",
-      "playgrounds": [
-        "hikingTrail",
-        "mountain",
-        "singleTrack",
-        "nightTime",
-        "woods"
-      ]
-    },
-    {
-      "id": 33950,
-      "startDate": "27th November 2026",
-      "name": "Ultra-Trail Kosciuszko by UTMB - Kosci100",
-      "startLocation": "Perisher Ski Resort, Australia",
-      "status": "registration_sold_out",
-      "distance": 105.6,
-      "elevationGain": 2973,
-      "runningStones": 3,
-      "category": "100k",
-      "link": "https://kosciuszko.utmb.world/races/kosci-100",
-      "playgrounds": [
-        "hikingTrail",
-        "mountain",
-        "singleTrack",
-        "nightTime",
-        "woods"
-      ]
-    },
-    {
-      "id": 33952,
-      "startDate": "26th November 2026",
-      "name": "Ultra-Trail Kosciuszko by UTMB - Kosci50",
-      "startLocation": "Perisher Ski Resort, Australia",
-      "status": "registration_sold_out",
-      "distance": 50.3,
-      "elevationGain": 1355,
-      "runningStones": 2,
       "category": "50k",
-      "link": "https://kosciuszko.utmb.world/races/kosci-50",
+      "link": "https://kodiak.utmb.world/races/50K",
       "playgrounds": [
-        "hikingTrail",
-        "mountain",
-        "singleTrack",
-        "nightTime",
-        "woods"
-      ]
-    },
-    {
-      "id": 33954,
-      "startDate": "26th November 2026",
-      "name": "Ultra-Trail Kosciuszko by UTMB - Kosci30",
-      "startLocation": "Perisher Ski Resort, Australia",
-      "status": "registration_sold_out",
-      "distance": 33,
-      "elevationGain": 596,
-      "runningStones": 1,
-      "category": "20k",
-      "link": "https://kosciuszko.utmb.world/races/kosci-30",
-      "playgrounds": [
-        "hikingTrail",
-        "mountain",
-        "singleTrack",
-        "woods"
+        "hikingTrail"
       ]
     },
     {
@@ -2374,7 +2434,7 @@
       "startDate": "14th May 2027",
       "name": "Trail Alsace by UTMB - Ultra-Trail des Chevaliers",
       "startLocation": "Station du Lac Blanc, massif des Vosges, France",
-      "status": "registration_open",
+      "status": "registration_sold_out",
       "distance": 158,
       "elevationGain": 5100,
       "runningStones": 4,
@@ -2612,7 +2672,7 @@
       "startDate": "10th September 2027",
       "name": "Wildstrubel by UTMB - Wild 70 Kandersteg",
       "startLocation": "Kandersteg, Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 72,
       "elevationGain": 4600,
       "runningStones": 6,
@@ -2772,6 +2832,21 @@
       ]
     },
     {
+      "id": 39254,
+      "startDate": "10th October 2027",
+      "name": "Kodiak Ultra Marathons by UTMB - 10K",
+      "startLocation": "The Village of Big Bear Lake, United States of America",
+      "status": "registration_open",
+      "distance": 5.9,
+      "elevationGain": 342,
+      "runningStones": null,
+      "category": null,
+      "link": "https://kodiak.utmb.world/races/10K",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
       "id": 39600,
       "startDate": "6th March 2027",
       "name": "Puerto Vallarta México by UTMB - Haramara 37K",
@@ -2809,15 +2884,21 @@
     {
       "id": 39662,
       "startDate": "30th May 2027",
-      "name": "Mountain Ultra Trail by UTMB® - MUT Lite",
+      "name": "Mountain Ultra Trail by UTMB® - MUT Lite by UTMB",
       "startLocation": "George, South Africa",
-      "status": null,
-      "distance": "11.00",
-      "elevationGain": 260,
+      "status": "registration_open",
+      "distance": 11.9,
+      "elevationGain": 312,
       "runningStones": null,
       "category": null,
-      "link": "https://mut.utmb.world/",
-      "playgrounds": []
+      "link": "https://mut.utmb.world/races/mutlite",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "mountain",
+        "singleTrack",
+        "road"
+      ]
     },
     {
       "id": 41432,
@@ -2978,7 +3059,7 @@
       "startDate": "11th September 2027",
       "name": "Wildstrubel by UTMB - Wild 10 Crans-Montana",
       "startLocation": "Crans-Montana, Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 10,
       "elevationGain": 500,
       "runningStones": null,
@@ -2989,6 +3070,92 @@
         "singleTrack",
         "dayTime",
         "mountain"
+      ]
+    },
+    {
+      "id": 42316,
+      "startDate": "10th July 2027",
+      "name": "PIUT by UTMB - PIUT 20",
+      "startLocation": "Ischgl, Austria",
+      "status": "registration_open",
+      "distance": 20,
+      "elevationGain": 1300,
+      "runningStones": 1,
+      "category": "20k",
+      "link": "https://piut.utmb.world/races/piut20",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "hill",
+        "road",
+        "singleTrack",
+        "woods"
+      ]
+    },
+    {
+      "id": 42320,
+      "startDate": "10th July 2027",
+      "name": "PIUT by UTMB - PIUT 30",
+      "startLocation": "Galtür, Austria",
+      "status": "registration_open",
+      "distance": 30,
+      "elevationGain": 1540,
+      "runningStones": 1,
+      "category": "20k",
+      "link": "https://piut.utmb.world/races/piut30",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "hill",
+        "mountain",
+        "road",
+        "singleTrack",
+        "woods"
+      ]
+    },
+    {
+      "id": 42322,
+      "startDate": "10th July 2027",
+      "name": "PIUT by UTMB - PIUT 50",
+      "startLocation": "Kappl, Austria",
+      "status": "registration_open",
+      "distance": 50,
+      "elevationGain": 3100,
+      "runningStones": 2,
+      "category": "50k",
+      "link": "https://piut.utmb.world/races/piut50",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "nightTime",
+        "hill",
+        "mountain",
+        "road",
+        "singleTrack",
+        "woods",
+        "nightTime"
+      ]
+    },
+    {
+      "id": 42324,
+      "startDate": "9th July 2027",
+      "name": "PIUT by UTMB - PIUT 85",
+      "startLocation": "See, Austria",
+      "status": "registration_open",
+      "distance": 85,
+      "elevationGain": 5200,
+      "runningStones": 3,
+      "category": "100k",
+      "link": "https://piut.utmb.world/races/piut85",
+      "playgrounds": [
+        "hikingTrail",
+        "nightTime",
+        "hill",
+        "mountain",
+        "nightTime",
+        "road",
+        "singleTrack",
+        "woods"
       ]
     },
     {
@@ -3143,8 +3310,8 @@
       "name": "Arc Of Attrition by UTMB - Arc 50K",
       "startLocation": "Harlyn Bay, United Kingdom",
       "status": "registration_sold_out",
-      "distance": 49.4,
-      "elevationGain": 1458,
+      "distance": 47.3,
+      "elevationGain": 1370,
       "runningStones": 2,
       "category": "50k",
       "link": "https://arcofattrition.utmb.world/races/Arc50k",
@@ -3306,6 +3473,28 @@
       ]
     },
     {
+      "id": 49142,
+      "startDate": "9th July 2027",
+      "name": "PIUT by UTMB - PIUT 100",
+      "startLocation": "See, Austria",
+      "status": "registration_open",
+      "distance": 100,
+      "elevationGain": 6300,
+      "runningStones": 3,
+      "category": "100k",
+      "link": "https://piut.utmb.world/races/piut100",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "hill",
+        "mountain",
+        "nightTime",
+        "road",
+        "singleTrack",
+        "woods"
+      ]
+    },
+    {
       "id": 49398,
       "startDate": "22nd April 2027",
       "name": "Pieniny by UTMB - Spiski Wędrowiec",
@@ -3450,9 +3639,9 @@
       "startDate": "24th January 2027",
       "name": "Arc Of Attrition by UTMB - Arc 20K",
       "startLocation": "Perranporth Airfield, United Kingdom",
-      "status": "registration_open",
-      "distance": 22.1,
-      "elevationGain": 744,
+      "status": "registration_sold_out",
+      "distance": 24.4,
+      "elevationGain": 826,
       "runningStones": 1,
       "category": "20k",
       "link": "https://arcofattrition.utmb.world/races/Arc20k",
@@ -3464,8 +3653,8 @@
     },
     {
       "id": 52670,
-      "startDate": "20th November 2026",
-      "name": "Bariloche Patagonia by UTMB - TRONADOR 130K",
+      "startDate": "20th November 2027",
+      "name": "Bariloche Patagonia by UTMB - TRONADOR ",
       "startLocation": "Centro Civico Bariloche, Argentina",
       "status": "registration_sold_out",
       "distance": 131,
@@ -3479,12 +3668,12 @@
     },
     {
       "id": 52672,
-      "startDate": "21st November 2026",
-      "name": "Bariloche Patagonia by UTMB - FREY 85K",
+      "startDate": "21st November 2027",
+      "name": "Bariloche Patagonia by UTMB - FREY",
       "startLocation": "CENTRO CÍVICO BARILOCHE, Argentina",
       "status": "registration_sold_out",
-      "distance": 88,
-      "elevationGain": 4760,
+      "distance": 91,
+      "elevationGain": 4900,
       "runningStones": 3,
       "category": "100k",
       "link": "https://bariloche.utmb.world/races/FREY",
@@ -3494,29 +3683,29 @@
     },
     {
       "id": 52674,
-      "startDate": "20th November 2026",
-      "name": "Bariloche Patagonia by UTMB - BELLA VISTA 55K",
+      "startDate": "19th November 2027",
+      "name": "Bariloche Patagonia by UTMB - PONTONEROS",
       "startLocation": "Los Baqueanos, Argentina",
       "status": "registration_sold_out",
-      "distance": 57.5,
+      "distance": 57,
       "elevationGain": 3000,
       "runningStones": 2,
       "category": "50k",
-      "link": "https://bariloche.utmb.world/races/BELLAVISTA",
+      "link": "https://bariloche.utmb.world/races/PONTONEROS",
       "playgrounds": [
         "hikingTrail"
       ]
     },
     {
       "id": 52676,
-      "startDate": "20th November 2026",
-      "name": "Bariloche Patagonia by UTMB - NAHUEL HUAPI 33K",
+      "startDate": "20th November 2027",
+      "name": "Bariloche Patagonia by UTMB - NAHUEL HUAPI ",
       "startLocation": "Los Baqueanos, Argentina",
       "status": "registration_sold_out",
-      "distance": 35,
-      "elevationGain": 1425,
-      "runningStones": 1,
-      "category": "20k",
+      "distance": 36,
+      "elevationGain": 1500,
+      "runningStones": 2,
+      "category": "50k",
       "link": "https://bariloche.utmb.world/races/NAHUELHUAPI",
       "playgrounds": [
         "hikingTrail"
@@ -3524,8 +3713,8 @@
     },
     {
       "id": 52678,
-      "startDate": "21st November 2026",
-      "name": "Bariloche Patagonia by UTMB - CERRO LINDO 22K",
+      "startDate": "21st November 2027",
+      "name": "Bariloche Patagonia by UTMB - CERRO LINDO",
       "startLocation": "Cerro Lindo, Argentina",
       "status": "registration_sold_out",
       "distance": 22,
@@ -3539,8 +3728,8 @@
     },
     {
       "id": 52680,
-      "startDate": "21st November 2026",
-      "name": "Bariloche Patagonia by UTMB - OTTO 12K",
+      "startDate": "20th November 2027",
+      "name": "Bariloche Patagonia by UTMB - OTTO ",
       "startLocation": "Otto, Argentina",
       "status": "registration_sold_out",
       "distance": 12.7,
@@ -3574,8 +3763,8 @@
       "name": "Chiangmai Thailand by UTMB® - HMONG 50-NIGHT",
       "startLocation": "Chiang Mai PAO Park, Thailand",
       "status": "registration_closed",
-      "distance": 63,
-      "elevationGain": 3000,
+      "distance": 60,
+      "elevationGain": 3100,
       "runningStones": 4,
       "category": "50k",
       "link": "https://chiangmai.utmb.world/races/HMONG50-NIGHT",
@@ -3589,8 +3778,8 @@
       "name": "Chiangmai Thailand by UTMB® - SUTHEP 20-NIGHT",
       "startLocation": "Chiang Mai PAO Park, Thailand",
       "status": "registration_closed",
-      "distance": 26,
-      "elevationGain": 1100,
+      "distance": 28,
+      "elevationGain": 1200,
       "runningStones": 2,
       "category": "20k",
       "link": "https://chiangmai.utmb.world/races/SUTHEP20-NIGHT",
@@ -3696,39 +3885,9 @@
       "status": "registration_open",
       "distance": 17,
       "elevationGain": 546,
-      "runningStones": null,
-      "category": null,
-      "link": "https://laketoba.utmb.world/races/legacydash17k",
-      "playgrounds": [
-        "road"
-      ]
-    },
-    {
-      "id": 54684,
-      "startDate": "14th November 2026",
-      "name": "HOKA Pacific Trails California by UTMB - 50K",
-      "startLocation": "Rancho San Fernando Rey, United States of America",
-      "status": "registration_sold_out",
-      "distance": 51,
-      "elevationGain": 1550,
-      "runningStones": 2,
-      "category": "50k",
-      "link": "https://pacifictrails.utmb.world/races/undefined",
-      "playgrounds": [
-        "hikingTrail"
-      ]
-    },
-    {
-      "id": 54690,
-      "startDate": "15th November 2026",
-      "name": "HOKA Pacific Trails California by UTMB - 25K",
-      "startLocation": "Rancho San Fernando Rey, United States of America",
-      "status": "registration_sold_out",
-      "distance": 25,
-      "elevationGain": 650,
       "runningStones": 1,
       "category": "20k",
-      "link": "https://pacifictrails.utmb.world/races/25K",
+      "link": "https://laketoba.utmb.world/races/legacydash17k",
       "playgrounds": [
         "hikingTrail"
       ]
@@ -3738,7 +3897,7 @@
       "startDate": "11th September 2027",
       "name": "Wildstrubel by UTMB - Wild NextGen Crans-Montana",
       "startLocation": "Crans-Montana, Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 10,
       "elevationGain": 500,
       "runningStones": null,
@@ -3821,7 +3980,7 @@
       "startDate": "2nd July 2027",
       "name": "Stubai Ultratrail by UTMB - Stubai 100",
       "startLocation": "Neustift im Stubaital , Austria",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 100,
       "elevationGain": 5800,
       "runningStones": 3,
@@ -3843,7 +4002,7 @@
       "startDate": "3rd July 2027",
       "name": "Stubai Ultratrail by UTMB - Stubai Ultra",
       "startLocation": "Neustift im Stubaital , Austria",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 57,
       "elevationGain": 4200,
       "runningStones": 2,
@@ -3865,7 +4024,7 @@
       "startDate": "3rd July 2027",
       "name": "Stubai Ultratrail by UTMB - Stubai Classic",
       "startLocation": "Neustift im Stubaital , Austria",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 31,
       "elevationGain": 2300,
       "runningStones": 2,
@@ -3881,7 +4040,7 @@
       "startDate": "3rd July 2027",
       "name": "Stubai Ultratrail by UTMB - Stubai Express",
       "startLocation": "Neustift im Stubaital , Austria",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 23,
       "elevationGain": 1240,
       "runningStones": 1,
@@ -3961,7 +4120,7 @@
       "startDate": "14th August 2027",
       "name": "Boréalys Mont-Tremblant by UTMB - Odyssée ",
       "startLocation": "Village Tremblant, Canada",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 81,
       "elevationGain": 4020,
       "runningStones": 3,
@@ -3982,7 +4141,7 @@
       "startDate": "15th August 2027",
       "name": "Boréalys Mont-Tremblant by UTMB - Tremblante",
       "startLocation": "Village Tremblant, Canada",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 46.4,
       "elevationGain": 2400,
       "runningStones": 2,
@@ -4002,7 +4161,7 @@
       "startDate": "14th August 2027",
       "name": "Boréalys Mont-Tremblant by UTMB - Diable ",
       "startLocation": "Village Tremblant, Canada",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 26.6,
       "elevationGain": 1645,
       "runningStones": 1,
@@ -4022,7 +4181,7 @@
       "startDate": "15th August 2027",
       "name": "Boréalys Mont-Tremblant by UTMB - Chutes-Croches",
       "startLocation": "Village Tremblant, Canada",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 14.5,
       "elevationGain": 896,
       "runningStones": 1,
@@ -4042,7 +4201,7 @@
       "startDate": "14th August 2027",
       "name": "Boréalys Mont-Tremblant by UTMB - Relais 80K",
       "startLocation": "Village Tremblant, Canada",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 81,
       "elevationGain": 4020,
       "runningStones": null,
@@ -4060,10 +4219,10 @@
     },
     {
       "id": 55558,
-      "startDate": "13th August 2027",
+      "startDate": "14th August 2027",
       "name": "Boréalys Mont-Tremblant by UTMB - P'tite 5K",
       "startLocation": "Village Tremblant, Canada",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 5.8,
       "elevationGain": 379,
       "runningStones": null,
@@ -4118,8 +4277,8 @@
       "name": "Vietnam Highlands Trail by UTMB - 50K ELEPHANT",
       "startLocation": "Lam Vien Square, Vietnam",
       "status": "registration_closed",
-      "distance": 54.6,
-      "elevationGain": 3106,
+      "distance": 54.3,
+      "elevationGain": 3100,
       "runningStones": 2,
       "category": "50k",
       "link": "https://vietnamhighlands.utmb.world/races/50Kelephant",
@@ -4134,7 +4293,7 @@
       "startLocation": "Clay Tunnel, Vietnam",
       "status": "registration_closed",
       "distance": 22.2,
-      "elevationGain": 1171,
+      "elevationGain": 1200,
       "runningStones": 1,
       "category": "20k",
       "link": "https://vietnamhighlands.utmb.world/races/20Kpinhatt",
@@ -4148,8 +4307,8 @@
       "name": "Vietnam Highlands Trail by UTMB - 10K TUYENLAM",
       "startLocation": "Clay Tunnel, Vietnam",
       "status": "registration_open",
-      "distance": 10.6,
-      "elevationGain": 435,
+      "distance": 10.9,
+      "elevationGain": 550,
       "runningStones": null,
       "category": null,
       "link": "https://vietnamhighlands.utmb.world/races/10Ktuyenlam",
@@ -4301,7 +4460,7 @@
       "startDate": "10th September 2027",
       "name": "Wildstrubel by UTMB - Wild Glacier Marathon Lenk",
       "startLocation": "Lenk , Switzerland",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 41,
       "elevationGain": 2500,
       "runningStones": 4,
@@ -4314,6 +4473,22 @@
         "hikingTrail",
         "singleTrack",
         "woods"
+      ]
+    },
+    {
+      "id": 57534,
+      "startDate": "10th July 2027",
+      "name": "PIUT by UTMB - PIUT TEN",
+      "startLocation": "Galtür, Austria",
+      "status": "registration_open",
+      "distance": 10,
+      "elevationGain": 94,
+      "runningStones": null,
+      "category": null,
+      "link": "https://piut.utmb.world/races/piut-ten",
+      "playgrounds": [
+        "hikingTrail",
+        "mountain"
       ]
     },
     {
@@ -4351,7 +4526,7 @@
       "startDate": "16th April 2027",
       "name": "Ultra-Trail Mogan by UTMB - DMG",
       "startLocation": "Jun'anli, China",
-      "status": "registration_closed",
+      "status": "registration_open",
       "distance": 96,
       "elevationGain": 5000,
       "runningStones": 3,
@@ -4367,7 +4542,7 @@
       "startDate": "17th April 2027",
       "name": "Ultra-Trail Mogan by UTMB - CMG",
       "startLocation": "naked Stables, China",
-      "status": "registration_closed",
+      "status": "registration_open",
       "distance": 67,
       "elevationGain": 3400,
       "runningStones": 3,
@@ -4383,7 +4558,7 @@
       "startDate": "16th April 2027",
       "name": "Ultra-Trail Mogan by UTMB - MMG",
       "startLocation": "Jun'anli, China",
-      "status": "registration_closed",
+      "status": "registration_open",
       "distance": 52,
       "elevationGain": 2900,
       "runningStones": 2,
@@ -4399,7 +4574,7 @@
       "startDate": "18th April 2027",
       "name": "Ultra-Trail Mogan by UTMB - EMG",
       "startLocation": "J.LALLI VALLEY, China",
-      "status": "registration_closed",
+      "status": "registration_open",
       "distance": 23,
       "elevationGain": 1200,
       "runningStones": 1,
@@ -4570,24 +4745,6 @@
       ]
     },
     {
-      "id": 61466,
-      "startDate": "15th November 2026",
-      "name": "TransLantau by UTMB - TransLantau15",
-      "startLocation": "Mui Wo, Hong Kong, China",
-      "status": "registration_sold_out",
-      "distance": 15,
-      "elevationGain": 500,
-      "runningStones": 1,
-      "category": "20k",
-      "link": "https://translantau.utmb.world/races/tl15",
-      "playgrounds": [
-        "hikingTrail",
-        "coastalPath",
-        "beach",
-        "hill"
-      ]
-    },
-    {
       "id": 61656,
       "startDate": "14th February 2027",
       "name": "Tarawera Ultra-Trail by UTMB® - T14",
@@ -4656,8 +4813,8 @@
       "name": "Vietnam Highlands Trail by UTMB - 100K LANGBIANG",
       "startLocation": "Lam Vien Square, Vietnam",
       "status": "registration_closed",
-      "distance": 101.5,
-      "elevationGain": 5722,
+      "distance": 101,
+      "elevationGain": 5700,
       "runningStones": 3,
       "category": "100k",
       "link": "https://vietnamhighlands.utmb.world/races/100Klangbiang",
@@ -4699,36 +4856,6 @@
         "dayTime",
         "singleTrack",
         "woods",
-        "hikingTrail"
-      ]
-    },
-    {
-      "id": 63228,
-      "startDate": "28th November 2026",
-      "name": "Chiangmai Thailand by UTMB® - PAGODA 50-DAY",
-      "startLocation": "Doi Inthanon National Park HQ, Thailand",
-      "status": "registration_closed",
-      "distance": 57,
-      "elevationGain": 3600,
-      "runningStones": 4,
-      "category": "50k",
-      "link": "https://chiangmai.utmb.world/races/PAGODA50-DAY",
-      "playgrounds": [
-        "hikingTrail"
-      ]
-    },
-    {
-      "id": 63230,
-      "startDate": "28th November 2026",
-      "name": "Chiangmai Thailand by UTMB® - PAGODA 50-NIGHT",
-      "startLocation": "Doi Inthanon National Park HQ, Thailand",
-      "status": "registration_closed",
-      "distance": 57,
-      "elevationGain": 3600,
-      "runningStones": 4,
-      "category": "50k",
-      "link": "https://chiangmai.utmb.world/races/PAGODA50-NIGHT",
-      "playgrounds": [
         "hikingTrail"
       ]
     },
@@ -4792,7 +4919,7 @@
       "startLocation": "Gressoney-La-Trinité, Italy",
       "status": "registration_open",
       "distance": 35,
-      "elevationGain": 1700,
+      "elevationGain": 1800,
       "runningStones": 2,
       "category": "50k",
       "link": "https://mrww.utmb.world/races/GLT",
@@ -5097,7 +5224,7 @@
       "startDate": "2nd July 2027",
       "name": "Stubai Ultratrail by UTMB - Stubai Sunnenseit´n Trail",
       "startLocation": "Neustift im Stubaital , Austria",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 14,
       "elevationGain": 700,
       "runningStones": 1,
@@ -5133,7 +5260,7 @@
       "startDate": "17th April 2027",
       "name": "Ultra-Trail Mogan by UTMB - NMG",
       "startLocation": "J.LALLI VALLEY, China",
-      "status": "available_soon",
+      "status": "registration_open",
       "distance": 36,
       "elevationGain": 1900,
       "runningStones": 2,
@@ -5142,6 +5269,127 @@
       "playgrounds": [
         "hikingTrail",
         "mountain"
+      ]
+    },
+    {
+      "id": 68368,
+      "startDate": "12th August 2027",
+      "name": "Boréalys Mont-Tremblant by UTMB - Chasse-galerie",
+      "startLocation": "Saint-Donat, Canada",
+      "status": "registration_open",
+      "distance": 128,
+      "elevationGain": 5195,
+      "runningStones": 4,
+      "category": "100m",
+      "link": "https://borealys.utmb.world/races/chasse-galerie-100M",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "hill",
+        "mountain",
+        "nightTime",
+        "singleTrack",
+        "woods",
+        "hikingTrail"
+      ]
+    },
+    {
+      "id": 68442,
+      "startDate": "15th October 2027",
+      "name": "Baie du Mont-Saint-Michel by UTMB - L'Ultra-Trail Baie du Mont-Saint-Michel - 100M",
+      "startLocation": "Mont-Saint-Michel, France",
+      "status": "registration_sold_out",
+      "distance": 153,
+      "elevationGain": 2200,
+      "runningStones": 4,
+      "category": "100m",
+      "link": "https://montsaintmichel.utmb.world/races/UTBMSM",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
+      "id": 68446,
+      "startDate": "15th October 2027",
+      "name": "Baie du Mont-Saint-Michel by UTMB - L'Ultra-Trail des Grandes Marées - 100K",
+      "startLocation": "Mont-Saint-Michel, France",
+      "status": "registration_sold_out",
+      "distance": 111,
+      "elevationGain": 1250,
+      "runningStones": 3,
+      "category": "100k",
+      "link": "https://montsaintmichel.utmb.world/races/UTGM",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
+      "id": 68448,
+      "startDate": "17th October 2027",
+      "name": "Baie du Mont-Saint-Michel by UTMB - Le Trail des Miquelots - 50K",
+      "startLocation": "Avranches, France",
+      "status": "registration_sold_out",
+      "distance": 50,
+      "elevationGain": 370,
+      "runningStones": 2,
+      "category": "50k",
+      "link": "https://montsaintmichel.utmb.world/races/TDM",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
+      "id": 68450,
+      "startDate": "16th October 2027",
+      "name": "Baie du Mont-Saint-Michel by UTMB - La Trace des Bulots – 20K",
+      "startLocation": "Jullouville, France",
+      "status": "registration_sold_out",
+      "distance": 25,
+      "elevationGain": 250,
+      "runningStones": 1,
+      "category": "20k",
+      "link": "https://montsaintmichel.utmb.world/races/TDB",
+      "playgrounds": [
+        "hikingTrail"
+      ]
+    },
+    {
+      "id": 68830,
+      "startDate": "19th September 2027",
+      "name": "Julian Alps Trail Run by UTMB - NO BORDERS 65 KM",
+      "startLocation": "Ferlach/Borovlje (Austria), Austria",
+      "status": "registration_open",
+      "distance": 69,
+      "elevationGain": 3600,
+      "runningStones": 3,
+      "category": "100k",
+      "link": "https://julianalps.utmb.world/races/65K",
+      "playgrounds": [
+        "hikingTrail",
+        "singleTrack",
+        "mountain",
+        "woods"
+      ]
+    },
+    {
+      "id": 69128,
+      "startDate": "28th May 2027",
+      "name": "Mountain Ultra Trail by UTMB® - MUT Baleka",
+      "startLocation": "George, South Africa",
+      "status": "available_soon",
+      "distance": 17,
+      "elevationGain": 683,
+      "runningStones": 1,
+      "category": "20k",
+      "link": "https://mut.utmb.world/races/mutbaleka",
+      "playgrounds": [
+        "hikingTrail",
+        "dayTime",
+        "hill",
+        "mountain",
+        "road",
+        "singleTrack",
+        "woods"
       ]
     }
   ]
