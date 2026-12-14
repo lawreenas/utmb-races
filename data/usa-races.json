@@ -2,6 +2,75 @@
   "updatedAt": "2026-12-14",
   "races": [
     {
+      "id": "bandera-100k",
+      "event": "Bandera Endurance Trail Race",
+      "race": "100K",
+      "startDate": "2027-01-09",
+      "dateNote": null,
+      "startLocation": "Bandera, Texas, United States",
+      "distance": 100,
+      "elevationGain": 2010,
+      "status": "registration_open",
+      "statusNote": "Open but flagged 'Almost sold out' on official site",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": "2027-01-09",
+      "registrationNote": "Open on RunSignup; price rises after 30 Dec 2026; closes race morning",
+      "link": "https://www.tejastrails.com/bandera",
+      "terrain": [
+        "hill",
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.tejastrails.com/bandera",
+        "https://runsignup.com/Race/Events/TX/Bandera/BanderaEnduranceTrailRun"
+      ],
+      "checkUrls": [
+        "https://runsignup.com/Race/Events/TX/Bandera/BanderaEnduranceTrailRun",
+        "https://www.tejastrails.com/bandera"
+      ],
+      "checkNotes": "Tejas Trails race on RunSignup, held 2nd weekend of Jan at Hill Country SNA. No longer a WSER Golden Ticket race (not on 2027 list); WS qualifier under 18h. Gain = official 3,300 ft per 50K lap x2."
+    },
+    {
+      "id": "sean-obrien-100k",
+      "event": "Sean O'Brien Trail Runs",
+      "race": "100K",
+      "startDate": "2027-01-30",
+      "dateNote": null,
+      "startLocation": "Calabasas, California, United States",
+      "distance": 99,
+      "elevationGain": 4020,
+      "status": "registration_sold_out",
+      "statusNote": "All distances sold out; free waitlist on UltraSignup",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": "2026-07-01",
+      "registrationCloses": "2027-01-03",
+      "registrationNote": "Opened 1 Jul 2026 on UltraSignup (per listing); waitlist until 3 Jan 2027",
+      "link": "https://www.khraces.com/series/sean-obrien-trail-runs",
+      "terrain": [
+        "mountain",
+        "singleTrack",
+        "hikingTrail",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.khraces.com/series/sean-obrien-trail-runs",
+        "https://ultrasignup.com/register.aspx?did=137739"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?did=137739",
+        "https://www.khraces.com/series/sean-obrien-trail-runs"
+      ],
+      "checkNotes": "Keira Henninger Events; registration on UltraSignup opens ~1 Jul and sells out. Starts Malibu Creek SP. Was a Golden Ticket race in past years but not on the 2027 GT list; still a WS qualifier."
+    },
+    {
       "id": "rocky-raccoon-100",
       "event": "Rocky Raccoon 100",
       "race": "",
@@ -34,6 +103,76 @@
         "https://runsignup.com/Race/Events/TX/Huntsville/RockyRaccoonEnduranceTrailRun"
       ],
       "checkNotes": "Registration on RunSignup opens ~June for the following Feb race and sells out; 5x20 mi loops, ~1,250 ft/loop (gain is an estimate)."
+    },
+    {
+      "id": "black-canyon-100k",
+      "event": "Black Canyon Ultras",
+      "race": "100K",
+      "startDate": "2027-02-13",
+      "dateNote": null,
+      "startLocation": "Spring Valley, Arizona, United States",
+      "distance": 100,
+      "elevationGain": 1590,
+      "status": "registration_sold_out",
+      "statusNote": "100K sold out (1,200 cap); free waitlist on UltraSignup",
+      "entry": "first-come",
+      "series": "Western States Golden Ticket",
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "Opening date not published; Aravaipa says closes 6 Feb, UltraSignup says 1 Feb",
+      "link": "https://www.aravaiparunning.com/blackcanyon/",
+      "terrain": [
+        "hikingTrail",
+        "singleTrack",
+        "hill",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.aravaiparunning.com/blackcanyon/",
+        "https://ultrasignup.com/register.aspx?did=137436",
+        "https://www.wser.org/golden-ticket-races/"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?did=137436",
+        "https://www.aravaiparunning.com/blackcanyon/",
+        "https://www.wser.org/golden-ticket-races/"
+      ],
+      "checkNotes": "Registration on UltraSignup (Aravaipa); price tiers step 1 Jul and 1 Dec. One of six HOKA Golden Ticket races for WSER 2027 (top 3 M/W); recheck GT list each year on wser.org."
+    },
+    {
+      "id": "zion-100",
+      "event": "Zion Ultras",
+      "race": "100 Mile",
+      "startDate": "2027-04-10",
+      "dateNote": null,
+      "startLocation": "Apple Valley, Utah, United States",
+      "distance": 156,
+      "elevationGain": 3190,
+      "status": "registration_open",
+      "statusNote": "Open on UltraSignup; not marked sold out",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": "2027-04-05",
+      "registrationNote": "Open now; price rises after 31 Jan; closes 5 Apr 2027. Charity bibs via RunSignup",
+      "link": "https://www.aravaiparunning.com/zion/",
+      "terrain": [
+        "hill",
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.aravaiparunning.com/zion/",
+        "https://ultrasignup.com/register.aspx?dtid=66545"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?dtid=66545",
+        "https://www.aravaiparunning.com/zion/"
+      ],
+      "checkNotes": "Ultra Adventures race now run by Aravaipa; registration on UltraSignup, price tiers end 31 Aug / 31 Jan / 5 Apr. Course 96.9 mi, mesas around Virgin/Apple Valley."
     },
     {
       "id": "cocodona-250",
@@ -105,6 +244,41 @@
         "https://ultrasignup.com/entrants_event.aspx?did=144976"
       ],
       "checkNotes": "VHTRC race; entry opened end of Oct on UltraSignup (lottery used in past years, none for 2027). Check entrants list for fill status."
+    },
+    {
+      "id": "broken-arrow-46k",
+      "event": "Broken Arrow Skyrace",
+      "race": "46K",
+      "startDate": "2027-06-19",
+      "dateNote": null,
+      "startLocation": "Olympic Valley, California, United States",
+      "distance": 45,
+      "elevationGain": 2740,
+      "status": "unknown",
+      "statusNote": "46K opened 8 Dec 2026; usually fills on opening day (unverified)",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": "2026-12-08",
+      "registrationCloses": null,
+      "registrationNote": "General reg 8 Dec 2026 9AM PT; waitlist invites mostly Apr-May, end 5 Jun",
+      "link": "https://www.brokenarrowskyrace.com/46k",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "singleTrack",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.brokenarrowskyrace.com/46k",
+        "https://www.brokenarrowskyrace.com",
+        "https://pacing-trail.fr/broken-arrow-2027-inscriptions-7-11-decembre-18h-formats-tarifs/"
+      ],
+      "checkUrls": [
+        "https://www.brokenarrowskyrace.com",
+        "https://ultrasignup.com/register.aspx?did=117118"
+      ],
+      "checkNotes": "Registration on UltraSignup (JS-only page, needs browser); general reg staggered by race over a week in early Dec, early window mid-Nov for deferrals/volunteers. 46K is the longest race."
     },
     {
       "id": "hardrock-100",
@@ -382,6 +556,41 @@
       "checkNotes": "Lottery 1-15 Jan on UltraSignup; rules posted late fall on superiorfalltrailrace.com. Point-to-point Gooseberry Falls SP to Lutsen, 102.9 mi."
     },
     {
+      "id": "mogollon-monster-100",
+      "event": "Mogollon Monster 100",
+      "race": "",
+      "startDate": "2027-09-11",
+      "dateNote": null,
+      "startLocation": "Pine, Arizona, United States",
+      "distance": 162,
+      "elevationGain": 4850,
+      "status": "registration_open",
+      "statusNote": "Open on RaceGoat, 232 spots left; price rises 15 Jan 2027",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "Open now; opening/closing dates not published. Requires prior 50-mile finish",
+      "link": "https://aravaiparunning.com/mogollon-monster/",
+      "terrain": [
+        "mountain",
+        "singleTrack",
+        "woods",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://aravaiparunning.com/mogollon-monster/",
+        "https://racegoat.com/events/mogollon-monster-2027"
+      ],
+      "checkUrls": [
+        "https://racegoat.com/events/mogollon-monster-2027",
+        "https://aravaiparunning.com/mogollon-monster/"
+      ],
+      "checkNotes": "Aravaipa race, registration moved to RaceGoat for 2027 (spots-left counter shown); 2026 sold out before race. Needs 50M finish + 8h volunteering; WS and Hardrock qualifier."
+    },
+    {
       "id": "run-rabbit-run-100",
       "event": "Run Rabbit Run 100",
       "race": "",
@@ -416,6 +625,40 @@
         "https://www.runrabbitrunsteamboat.com/"
       ],
       "checkNotes": "Registration page states opening date (early Dec) for next year; homepage banner shows full/waitlist. Course page: ~101.5 mi, 20,391 ft."
+    },
+    {
+      "id": "pikes-peak-marathon",
+      "event": "Pikes Peak Marathon",
+      "race": "",
+      "startDate": "2027-09-19",
+      "dateNote": null,
+      "startLocation": "Manitou Springs, Colorado, United States",
+      "distance": 42,
+      "elevationGain": 2380,
+      "status": "available_soon",
+      "statusNote": "General registration opens 1 Mar 2027, 5:00 MST",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": "2027-03-01",
+      "registrationCloses": null,
+      "registrationNote": "First-come until sold out (waitlist possible); 2026 deferrals pre-register from 15 Jan",
+      "link": "https://pikespeakmarathon.org/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "singleTrack",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://pikespeakmarathon.org/marathon.html",
+        "https://pikespeakmarathon.org/"
+      ],
+      "checkUrls": [
+        "https://pikespeakmarathon.org/marathon.html",
+        "https://runsignup.com/Race/CO/ManitouSprings/PikesPeakMarathon"
+      ],
+      "checkNotes": "Registration on RunSignup opens 1 Mar each year, sells out within weeks. Ascent is Saturday, Marathon Sunday (19 Sep 2027)."
     },
     {
       "id": "bear-100",
@@ -487,6 +730,41 @@
       "checkNotes": "Lottery on UltraSignup ~mid-late Oct for the following year's race (early Oct since 2026 move); dates on ac100.com/reg."
     },
     {
+      "id": "lake-sonoma-50",
+      "event": "Lake Sonoma 50",
+      "race": "50 Mile",
+      "startDate": "2027-10-16",
+      "dateNote": null,
+      "startLocation": "Geyserville, California, United States",
+      "distance": 83,
+      "elevationGain": 3230,
+      "status": "lottery",
+      "statusNote": "Lottery applications open 1 Dec 2026 - 14 Jan 2027; draw 15 Jan",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-12-01",
+      "registrationCloses": "2027-01-14",
+      "registrationNote": "Free lottery, 250 spots; winners announced 15 Jan 2027 noon PT",
+      "link": "https://www.aravaiparunning.com/california-races/sonoma/",
+      "terrain": [
+        "hill",
+        "singleTrack",
+        "woods",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://racegoat.com/events/sonoma-fall-classic-2027",
+        "https://www.aravaiparunning.com/california-races/sonoma/",
+        "https://www.endurancesportswire.com/lake-sonoma-race-series-changes-for-growth-sponsors-media-and-to-help-western-state-qualifiers/"
+      ],
+      "checkUrls": [
+        "https://racegoat.com/events/sonoma-fall-classic-2027",
+        "https://www.aravaiparunning.com/california-races/sonoma/"
+      ],
+      "checkNotes": "Since 2026 the 50M runs in October within Aravaipa's Sonoma Fall Classic (RaceGoat); lottery 1 Dec-14 Jan, draw 15 Jan. April weekend is now the separate Lake Sonoma 100K/50K (runlakesonoma.com)."
+    },
+    {
       "id": "javelina-jundred",
       "event": "Javelina Jundred",
       "race": "100 Mile",
@@ -498,7 +776,7 @@
       "status": "available_soon",
       "statusNote": "Registration opens 1 Jan each year (2027 date inferred)",
       "entry": "first-come",
-      "series": null,
+      "series": "Western States Golden Ticket",
       "registrationOpens": null,
       "registrationCloses": null,
       "registrationNote": "TBA; opens 1 Jan each year on UltraSignup, waitlist if sold out",
@@ -585,6 +863,42 @@
         "https://en.wikipedia.org/wiki/Barkley_Marathons"
       ],
       "checkNotes": "No official website; dates and application process are kept secret. Official 100 mi (5 loops), commonly estimated ~130 mi; Frozen Head State Park."
+    },
+    {
+      "id": "jfk-50-mile",
+      "event": "JFK 50 Mile",
+      "race": "",
+      "startDate": null,
+      "dateNote": "Not announced; usually Sat before Thanksgiving (likely 20 Nov 2027)",
+      "startLocation": "Boonsboro, Maryland, United States",
+      "distance": 81,
+      "elevationGain": null,
+      "status": "available_soon",
+      "statusNote": "2027 registration not yet announced; 2026 sold out in record time",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "TBA; 2026 registration opened 1 Mar 2026 at midnight on RunSignup",
+      "link": "https://www.jfk50mile.org/",
+      "terrain": [
+        "hikingTrail",
+        "woods",
+        "road",
+        "hill",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.jfk50mile.org/registration",
+        "https://runsignup.com/Race/MD/Boonsboro/JFK50Mile",
+        "https://jfk50mile.org/course"
+      ],
+      "checkUrls": [
+        "https://www.jfk50mile.org/registration",
+        "https://runsignup.com/Race/MD/Boonsboro/JFK50Mile"
+      ],
+      "checkNotes": "Registration on RunSignup, historically opens 1 Mar and sells out fast. Point-to-point Boonsboro to Williamsport (AT, C&O towpath, roads); no official total gain published."
     }
   ]
 }
