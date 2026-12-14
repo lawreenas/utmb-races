@@ -1,0 +1,590 @@
+{
+  "updatedAt": "2026-12-14",
+  "races": [
+    {
+      "id": "rocky-raccoon-100",
+      "event": "Rocky Raccoon 100",
+      "race": "",
+      "startDate": "2027-02-06",
+      "dateNote": null,
+      "startLocation": "Huntsville, Texas, United States",
+      "distance": 161,
+      "elevationGain": 1900,
+      "status": "registration_sold_out",
+      "statusNote": "Full; waitlist open on RunSignup",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": "2026-06-10",
+      "registrationCloses": null,
+      "registrationNote": "First-come on RunSignup from 10 Jun 2026; now waitlist only",
+      "link": "https://www.tejastrails.com/rocky100",
+      "terrain": [
+        "woods",
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.tejastrails.com/rocky100",
+        "https://runsignup.com/Race/Events/TX/Huntsville/RockyRaccoonEnduranceTrailRun"
+      ],
+      "checkUrls": [
+        "https://www.tejastrails.com/rocky100",
+        "https://runsignup.com/Race/Events/TX/Huntsville/RockyRaccoonEnduranceTrailRun"
+      ],
+      "checkNotes": "Registration on RunSignup opens ~June for the following Feb race and sells out; 5x20 mi loops, ~1,250 ft/loop (gain is an estimate)."
+    },
+    {
+      "id": "cocodona-250",
+      "event": "Cocodona 250",
+      "race": "",
+      "startDate": "2027-05-02",
+      "dateNote": null,
+      "startLocation": "Black Canyon City, Arizona, United States",
+      "distance": 408,
+      "elevationGain": 11870,
+      "status": "registration_sold_out",
+      "statusNote": "2027 lottery drawn 1 Jun 2026; field set, waitlist only",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-05-01",
+      "registrationCloses": "2026-05-18",
+      "registrationNote": "First-ever lottery (250 only); results 1 Jun 2026; 300 waitlist spots drawn",
+      "link": "https://www.aravaiparunning.com/cocodona/",
+      "terrain": [
+        "mountain",
+        "hikingTrail",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.aravaiparunning.com/cocodona/",
+        "https://www.aravaiparunning.com/cocodona/lottery/",
+        "https://www.aravaiparunning.com/2026/03/29/cocodona-250-moves-to-lottery-registration-for-2027/"
+      ],
+      "checkUrls": [
+        "https://www.aravaiparunning.com/cocodona/lottery/",
+        "https://www.aravaiparunning.com/cocodona/"
+      ],
+      "checkNotes": "Lottery page has window (~late Apr/May, a year ahead) and results date (~1 Jun). Finish Flagstaff; 2027 figures 253.5 mi, 38,943 ft. UltraSignup said lottery opened 27 Apr vs Aravaipa 1 May."
+    },
+    {
+      "id": "massanutten-mountain-trails-100",
+      "event": "Massanutten Mountain Trails 100",
+      "race": "",
+      "startDate": "2027-05-15",
+      "dateNote": null,
+      "startLocation": "Fort Valley, Virginia, United States",
+      "distance": 161,
+      "elevationGain": 5490,
+      "status": "registration_open",
+      "statusNote": "Open since 31 Oct 2026 (no lottery); closes 25 Apr 2027",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": "2026-10-31",
+      "registrationCloses": "2027-04-25",
+      "registrationNote": "First-come on UltraSignup, no lottery for 2027; refunds (less $100) to 16 Apr",
+      "link": "https://new.vhtrc.org/races/mmt",
+      "terrain": [
+        "mountain",
+        "singleTrack",
+        "woods",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://ultrasignup.com/register.aspx?did=144976",
+        "https://new.vhtrc.org/races/mmt"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?did=144976",
+        "https://new.vhtrc.org/races/mmt",
+        "https://ultrasignup.com/entrants_event.aspx?did=144976"
+      ],
+      "checkNotes": "VHTRC race; entry opened end of Oct on UltraSignup (lottery used in past years, none for 2027). Check entrants list for fill status."
+    },
+    {
+      "id": "hardrock-100",
+      "event": "Hardrock 100",
+      "race": "",
+      "startDate": "2027-07-09",
+      "dateNote": null,
+      "startLocation": "Silverton, Colorado, United States",
+      "distance": 161,
+      "elevationGain": 10190,
+      "status": "registration_sold_out",
+      "statusNote": "Lottery drawn 5 Dec 2026; 2027 entrants and wait lists published",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": "2026-10-14",
+      "registrationNote": "Qualifier-only lottery, window early Oct (closed 14 Oct 2026); drawn 5 Dec 2026",
+      "link": "https://hardrock100.com/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://hardrock100.com/",
+        "https://hardrock100.com/hardrock-entry.php",
+        "https://ultrasignup.com/register.aspx?did=142680"
+      ],
+      "checkUrls": [
+        "https://hardrock100.com/hardrock-entry.php",
+        "https://hardrock100.com/hardrock-lottery.php",
+        "https://ultrasignup.com/register.aspx?did=142680"
+      ],
+      "checkNotes": "Lottery application on UltraSignup during first two weeks of October (exact dates announced in Sept); draw first weekend of December; entrants/wait lists spreadsheet linked from hardrock100.com home."
+    },
+    {
+      "id": "high-lonesome-100",
+      "event": "High Lonesome 100",
+      "race": "",
+      "startDate": "2027-07-16",
+      "dateNote": null,
+      "startLocation": "Mount Princeton, Colorado, United States",
+      "distance": 161,
+      "elevationGain": 7100,
+      "status": "lottery",
+      "statusNote": "Lottery applications closed 9 Dec 2026; draw 19 Dec 2026",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-12-02",
+      "registrationCloses": "2026-12-09",
+      "registrationNote": "Lottery application window; draw 19 Dec 2026 6 PM (Salida, livestreamed)",
+      "link": "https://www.highlonesome100.com/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.highlonesome100.com/",
+        "https://www.highlonesome100.com/course"
+      ],
+      "checkUrls": [
+        "https://www.highlonesome100.com/",
+        "https://www.highlonesome100.com/course"
+      ],
+      "checkNotes": "Homepage lists lottery window (early Dec, one week), draw date (mid/late Dec) and race date; entrants/waitlist page in Runners menu. Course page says 23,300 ft (homepage says 23,500)."
+    },
+    {
+      "id": "cascade-crest-100",
+      "event": "Cascade Crest 100",
+      "race": "",
+      "startDate": "2027-07-16",
+      "dateNote": null,
+      "startLocation": "Easton, Washington, United States",
+      "distance": 161,
+      "elevationGain": 7010,
+      "status": "lottery",
+      "statusNote": "Lottery open until 4 Jan 2027; results 15 Jan. Alt course likely",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-12-06",
+      "registrationCloses": "2027-01-04",
+      "registrationNote": "Lottery window (cap 180); results + waitlist announced 15 Jan 2027",
+      "link": "https://www.cascadecrest100.com/",
+      "terrain": [
+        "mountain",
+        "singleTrack",
+        "woods",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.cascadecrest100.com/registration",
+        "https://ultrasignup.com/register.aspx?did=144582"
+      ],
+      "checkUrls": [
+        "https://www.cascadecrest100.com/registration",
+        "https://ultrasignup.com/register.aspx?did=144582"
+      ],
+      "checkNotes": "Lottery on UltraSignup early Dec to early Jan, results mid-Jan. 2027 likely on out-and-back alternate course (Three Queens Fire); 23,000+ ft is standard course."
+    },
+    {
+      "id": "vermont-100",
+      "event": "Vermont 100",
+      "race": "100 Mile",
+      "startDate": "2027-07-17",
+      "dateNote": null,
+      "startLocation": "West Windsor, Vermont, United States",
+      "distance": 161,
+      "elevationGain": 5180,
+      "status": "available_soon",
+      "statusNote": "Early entry (qualified) 11–20 Dec; general lottery 1–8 Jan 2027",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2027-01-01",
+      "registrationCloses": "2027-01-08",
+      "registrationNote": "General lottery window; live draw 10 Jan 2027, then waitlist",
+      "link": "https://vermont100.com/",
+      "terrain": [
+        "hill",
+        "woods",
+        "hikingTrail",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://vermont100.com/race-entry",
+        "https://vermont100.com/race-details"
+      ],
+      "checkUrls": [
+        "https://vermont100.com/race-entry",
+        "https://www.runreg.com/vermont-100"
+      ],
+      "checkNotes": "Race-entry page has the timeline: early entry mid-Dec, general lottery first week of Jan on RunReg, live draw ~10 Jan. Event weekend 16-18 Jul 2027, 100M starts 4am Sat."
+    },
+    {
+      "id": "badwater-135",
+      "event": "Badwater 135",
+      "race": "",
+      "startDate": "2027-07-19",
+      "dateNote": null,
+      "startLocation": "Death Valley, California, United States",
+      "distance": 217,
+      "elevationGain": 4450,
+      "status": "available_soon",
+      "statusNote": "Applications open 2 Jan 2027 (09:00 PT), close 20 Jan",
+      "entry": "invitation",
+      "series": null,
+      "registrationOpens": "2027-01-02",
+      "registrationCloses": "2027-01-20",
+      "registrationNote": "Application window (qualifying standards); field announced 7 Feb 2027",
+      "link": "https://www.badwater.com/",
+      "terrain": [
+        "road",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.badwater.com/?p=550"
+      ],
+      "checkUrls": [
+        "https://www.badwater.com/?p=550",
+        "https://www.badwater.com/blog/"
+      ],
+      "checkNotes": "Schedule of events page lists application window (early-mid Jan), field announcement (early Feb, FB/YouTube live) and race dates (mid/late Jul)."
+    },
+    {
+      "id": "leadville-trail-100-run",
+      "event": "Leadville Trail 100 Run",
+      "race": "",
+      "startDate": "2027-08-21",
+      "dateNote": null,
+      "startLocation": "Leadville, Colorado, United States",
+      "distance": 160,
+      "elevationGain": 4720,
+      "status": "lottery",
+      "statusNote": "Lottery application open 1–15 Dec 2026; results 6 Jan 2027",
+      "entry": "lottery",
+      "series": "Leadville Race Series",
+      "registrationOpens": "2026-12-01",
+      "registrationCloses": "2026-12-15",
+      "registrationNote": "Lottery application window (closes 11:59 PM MST); results 6 Jan 2027",
+      "link": "https://www.leadvilleraceseries.com/run/leadvilletrail100run/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.leadvilleraceseries.com/run/leadvilletrail100run/"
+      ],
+      "checkUrls": [
+        "https://www.leadvilleraceseries.com/run/leadvilletrail100run/"
+      ],
+      "checkNotes": "Life Time race page lists date, lottery window (early-mid Dec) and results date (early Jan). 2027 course TBD: traditional 99.7 mi/15,492 ft used; 2026 Willow Fire reroute was 13,357 ft."
+    },
+    {
+      "id": "wasatch-front-100",
+      "event": "Wasatch Front 100",
+      "race": "",
+      "startDate": "2027-09-10",
+      "dateNote": null,
+      "startLocation": "Kaysville, Utah, United States",
+      "distance": 161,
+      "elevationGain": 7310,
+      "status": "lottery",
+      "statusNote": "Lottery application open 1 Dec 2026 – 4 Jan 2027",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-12-01",
+      "registrationCloses": "2027-01-04",
+      "registrationNote": "Lottery application on UltraSignup; draw typically last Sat of Jan (2027 date TBA)",
+      "link": "https://www.wasatch100.com/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.wasatch100.com/",
+        "https://ultrasignup.com/register.aspx?did=147503",
+        "https://wasatch100.com/registration/registration-information/"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?did=147503",
+        "https://wasatch100.com/registration/registration-information/",
+        "https://wasatch100.com/?p=2118"
+      ],
+      "checkNotes": "Applications on UltraSignup 1 Dec – ~4 Jan each year; lottery date/time page on wasatch100.com (typically late Jan). Race is first Fri after Labor Day; starts East Mountain Wilderness Park, Kaysville."
+    },
+    {
+      "id": "superior-100",
+      "event": "Superior 100",
+      "race": "",
+      "startDate": "2027-09-10",
+      "dateNote": null,
+      "startLocation": "Two Harbors, Minnesota, United States",
+      "distance": 166,
+      "elevationGain": 5290,
+      "status": "available_soon",
+      "statusNote": "Lottery opens 1 Jan 2027 (09:00 CT), closes 15 Jan",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2027-01-01",
+      "registrationCloses": "2027-01-15",
+      "registrationNote": "Lottery window on UltraSignup; draw date TBA (after close)",
+      "link": "https://www.superiorfalltrailrace.com/",
+      "terrain": [
+        "woods",
+        "singleTrack",
+        "hill",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://ultrasignup.com/register.aspx?did=147685",
+        "https://superiorfalltrailrace.com/?p=1686"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?did=147685",
+        "https://www.superiorfalltrailrace.com/"
+      ],
+      "checkNotes": "Lottery 1-15 Jan on UltraSignup; rules posted late fall on superiorfalltrailrace.com. Point-to-point Gooseberry Falls SP to Lutsen, 102.9 mi."
+    },
+    {
+      "id": "run-rabbit-run-100",
+      "event": "Run Rabbit Run 100",
+      "race": "",
+      "startDate": "2027-09-17",
+      "dateNote": null,
+      "startLocation": "Steamboat Springs, Colorado, United States",
+      "distance": 163,
+      "elevationGain": 6210,
+      "status": "registration_sold_out",
+      "statusNote": "Opened 6 Dec 2026; 100-milers (Hare & Tortoise) full, waitlist open",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": "2026-12-06",
+      "registrationCloses": null,
+      "registrationNote": "First-come on UltraSignup from 6 Dec 2026 7 AM MST; waitlist after 100 Hares/350 Tortoises",
+      "link": "https://www.runrabbitrunsteamboat.com/",
+      "terrain": [
+        "mountain",
+        "highAltitude",
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://www.runrabbitrunsteamboat.com/",
+        "https://www.runrabbitrunsteamboat.com/registration",
+        "https://www.runrabbitrunsteamboat.com/the-course"
+      ],
+      "checkUrls": [
+        "https://www.runrabbitrunsteamboat.com/registration",
+        "https://www.runrabbitrunsteamboat.com/"
+      ],
+      "checkNotes": "Registration page states opening date (early Dec) for next year; homepage banner shows full/waitlist. Course page: ~101.5 mi, 20,391 ft."
+    },
+    {
+      "id": "bear-100",
+      "event": "The Bear 100",
+      "race": "",
+      "startDate": "2027-09-24",
+      "dateNote": null,
+      "startLocation": "Logan, Utah, United States",
+      "distance": 161,
+      "elevationGain": 6950,
+      "status": "lottery",
+      "statusNote": "Lottery applications closed 10 Dec 2026; draw 19 Dec 2026",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-11-15",
+      "registrationCloses": "2026-12-10",
+      "registrationNote": "Lottery application window (qualifier + 8h service required); draw 19 Dec 2026 7 PM MST",
+      "link": "https://www.bear100.com/",
+      "terrain": [
+        "mountain",
+        "woods",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://ultrasignup.com/register.aspx?did=144987",
+        "https://www.bear100.com/"
+      ],
+      "checkUrls": [
+        "https://ultrasignup.com/register.aspx?did=144987",
+        "https://ultrasignup.com/lottery/lottery_applicants.aspx?did=144987",
+        "https://www.bear100.com/"
+      ],
+      "checkNotes": "bear100.com blocks bots (captcha); UltraSignup listing has dates. Lottery window mid-Nov to ~10 Dec, draw mid/late Dec. Point-to-point from Logan, UT to Bear Lake area."
+    },
+    {
+      "id": "angeles-crest-100",
+      "event": "Angeles Crest 100",
+      "race": "",
+      "startDate": "2027-10-02",
+      "dateNote": null,
+      "startLocation": "Altadena, California, United States",
+      "distance": 162,
+      "elevationGain": 6100,
+      "status": "registration_sold_out",
+      "statusNote": "Lottery drawn 30 Oct 2026; 100M sold out, waitlist only",
+      "entry": "lottery",
+      "series": null,
+      "registrationOpens": "2026-10-12",
+      "registrationCloses": "2026-10-26",
+      "registrationNote": "Lottery window; entrants and waitlist announced 30 Oct 2026",
+      "link": "https://ac100.com/",
+      "terrain": [
+        "mountain",
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://ac100.com/reg/",
+        "https://ultrasignup.com/register.aspx?did=144835"
+      ],
+      "checkUrls": [
+        "https://ac100.com/reg/",
+        "https://ultrasignup.com/register.aspx?did=144835"
+      ],
+      "checkNotes": "Lottery on UltraSignup ~mid-late Oct for the following year's race (early Oct since 2026 move); dates on ac100.com/reg."
+    },
+    {
+      "id": "javelina-jundred",
+      "event": "Javelina Jundred",
+      "race": "100 Mile",
+      "startDate": "2027-10-30",
+      "dateNote": null,
+      "startLocation": "Fort McDowell, Arizona, United States",
+      "distance": 161,
+      "elevationGain": 1920,
+      "status": "available_soon",
+      "statusNote": "Registration opens 1 Jan each year (2027 date inferred)",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "TBA; opens 1 Jan each year on UltraSignup, waitlist if sold out",
+      "link": "https://aravaiparunning.com/javelina",
+      "terrain": [
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://aravaiparunning.com/javelina"
+      ],
+      "checkUrls": [
+        "https://aravaiparunning.com/javelina",
+        "https://ultrasignup.com/register.aspx?eid=319"
+      ],
+      "checkNotes": "Aravaipa page states registration opens 1 Jan each year; race is Halloween weekend in McDowell Mountain Regional Park. Not UTMB."
+    },
+    {
+      "id": "bighorn-100",
+      "event": "Bighorn Trail 100",
+      "race": "",
+      "startDate": null,
+      "dateNote": "Expected 18–19 Jun 2027 (third-party calendars; not yet confirmed on official site)",
+      "startLocation": "Dayton, Wyoming, United States",
+      "distance": 161,
+      "elevationGain": 6250,
+      "status": "unknown",
+      "statusNote": "Official site says registration opens 15 Oct; 2027 status not confirmed",
+      "entry": "first-come",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "First-come; official site: opens 15 Oct for 100mi & 52mi (year not stated)",
+      "link": "https://bighorntrailrun.com/",
+      "terrain": [
+        "mountain",
+        "singleTrack",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://bighorntrailrun.com/",
+        "https://bighorntrailrun.com/race-announcements",
+        "https://gotrail.run/en/event/bighorn-trail-run"
+      ],
+      "checkUrls": [
+        "https://bighorntrailrun.com/",
+        "https://bhtr.itsyourrace.com",
+        "https://bighorntrailrun.com/race-announcements"
+      ],
+      "checkNotes": "Homepage banner gives registration opening (15 Oct for 100/52); registration via ItsYourRace (bhtr.itsyourrace.com, blocks bots). Race is mid/late June; 100mi out-and-back from Dayton area, 20,500+ ft."
+    },
+    {
+      "id": "barkley-marathons",
+      "event": "The Barkley Marathons",
+      "race": "",
+      "startDate": null,
+      "dateNote": "Date secret; usually Mar–Apr (2026 edition started 14 Feb)",
+      "startLocation": "Wartburg, Tennessee, United States",
+      "distance": 161,
+      "elevationGain": null,
+      "status": "unknown",
+      "statusNote": "Entry by secret email application; no public registration",
+      "entry": "invitation",
+      "series": null,
+      "registrationOpens": null,
+      "registrationCloses": null,
+      "registrationNote": "Not published; ~40 accepted via emailed essay application",
+      "link": "https://en.wikipedia.org/wiki/Barkley_Marathons",
+      "terrain": [
+        "woods",
+        "hill",
+        "nightTime",
+        "dayTime"
+      ],
+      "lastChecked": "2026-12-14",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barkley_Marathons"
+      ],
+      "checkUrls": [
+        "https://en.wikipedia.org/wiki/Barkley_Marathons"
+      ],
+      "checkNotes": "No official website; dates and application process are kept secret. Official 100 mi (5 loops), commonly estimated ~130 mi; Frozen Head State Park."
+    }
+  ]
+}

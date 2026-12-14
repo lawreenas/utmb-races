@@ -239,6 +239,9 @@ th.like, td.like { width: 1%; padding-right: 0; text-align: center; }
   td.date { font-size: 12px; color: var(--muted); }
   td.loc { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
   td.loc .sub { display: none; }
+  td.reg { font-size: 12px; margin-top: 6px; padding-right: 32px; white-space: normal; }
+  td.reg::before { content: "Registration "; color: var(--muted); }
+  td.reg .sub { max-width: none; }
 }
 
 /* Page nav */
@@ -250,8 +253,10 @@ th.like, td.like { width: 1%; padding-right: 0; text-align: center; }
 /* Curated Europe page */
 .s-lottery { color: var(--lottery); background: var(--lottery-bg); }
 td.status .sub { margin-top: 3px; max-width: 180px; }
-[data-page=europe] .stones { display: none; }
-[data-page=europe] td.loc .sub { display: none; }
+[data-page=europe] .stones, [data-page=usa] .stones { display: none; }
+[data-page=europe] td.loc .sub, [data-page=usa] td.loc .sub { display: none; }
+td.reg { white-space: nowrap; font-variant-numeric: tabular-nums; }
+td.reg .sub { white-space: normal; max-width: 200px; margin-top: 3px; }
 td.date .sub { white-space: normal; max-width: 140px; }
 a.map { text-decoration: none; }
 a.map:hover { text-decoration: underline; }

@@ -1,8 +1,8 @@
 # UTMB Races
 
-A minimal static web app (GitHub Pages) that lists upcoming **UTMB World Series** races and their registration availability. A second page, **Iconic Europe**, lists famous European trail races that aren't part of the UTMB World Series.
+A minimal static web app (GitHub Pages) that lists upcoming **UTMB World Series** races and their registration availability. Two more pages, **Iconic Europe** and **Iconic USA**, list famous trail races that aren't part of the UTMB World Series.
 
-Live: https://lawreenas.github.io/utmb-races/ · [Iconic Europe](https://lawreenas.github.io/utmb-races/europe.html) · [Hut to Hut](https://lawreenas.github.io/utmb-races/huts.html)
+Live: https://lawreenas.github.io/utmb-races/ · [Iconic Europe](https://lawreenas.github.io/utmb-races/europe.html) · [Iconic USA](https://lawreenas.github.io/utmb-races/usa.html) · [Hut to Hut](https://lawreenas.github.io/utmb-races/huts.html)
 
 ## Features
 
@@ -48,9 +48,15 @@ A hand-curated list of classic European races outside the UTMB World Series, for
 - It has the same table, likes, search, sorting and URL-shareable filters as the UTMB page.
 - **Availability** adds a **Lottery** badge. Each badge has a short note underneath with the key dates, such as when a lottery opens or when a race sold out.
 - If a date isn't announced yet, the race shows **TBA** with a note (e.g. "Expected late Aug 2027"). These races are always listed.
+- **Registration** shows the registration or lottery application window for the next edition (e.g. "1 Nov – 15 Nov 2026", "Opens 10 Dec 2026" or TBA), with the draw or results dates underneath. Sorting by it puts the next upcoming window first.
 - Extra filters: **Entry** (first come, lottery, qualification, mixed) and **Series** (Golden Trail World Series, Skyrunner World Series, World Trail Majors, …).
 - **Category** (20K/50K/100K/100M) is derived from distance (<35, <75, <140, ≥140 km). Running Stones and continent don't apply, so they're hidden.
 - Data: `data/europe-races.json`, researched by hand from official race sites. The header shows the "Last checked" date. There's no live API and no Refresh button. Statuses change around opening and lottery dates, so always check the official site (each race name links to it).
+
+### Iconic USA page (`usa.html`)
+The same page for classic US ultras outside the UTMB World Series, mostly 100 km and 100 mile races such as Hardrock, Leadville, Badwater, Wasatch, Black Canyon and Javelina. The location dropdown filters by **state**. Data: `data/usa-races.json`.
+
+Each curated race also stores `checkUrls` and `checkNotes` (not displayed): the pages to re-check and the usual yearly timing, so statuses can be refreshed quickly.
 
 ### Hut to Hut page (`huts.html`)
 Well-known multi-day routes in Europe where you sleep in huts, refuges or village guesthouses. Examples: TMB, Walker's Haute Route, Alta Via 1 and 2, GR20, HRP, Carros de Foc, Kungsleden, Laugavegur and the High Scardus Trail.
@@ -114,6 +120,7 @@ After you change `Code.gs`, publish a new version: **Deploy → Manage deploymen
 | `data/races.json` | Bundled fallback snapshot (UTMB) |
 | `europe.html` | Iconic Europe page (`<body data-page="europe">`; same `app.js`) |
 | `data/europe-races.json` | Curated non-UTMB European races |
+| `usa.html`, `data/usa-races.json` | Iconic USA page and its curated races |
 | `huts.html`, `huts.js` | Hut to Hut page and its logic |
 | `data/huts.json` | Curated hut-to-hut routes |
 | `apps-script/Code.gs` | Google Apps Script backend (shared cache and UTMB proxy) |
@@ -132,4 +139,4 @@ No build step and no dependencies.
 The repo includes project skills in `.claude/skills/`:
 - **update-races-snapshot**: regenerates `data/races.json` from the UTMB API (`scripts/update.sh`).
 - **manage-hut-routes**: adds, updates, removes and marks routes done in `data/huts.json`. It includes a validator (`scripts/validate.mjs`).
-- **manage-europe-races**: adds, updates, re-checks or removes races in `data/europe-races.json`. It covers the record format, how to roll a race over to its next edition, and a validator (`scripts/validate.mjs`) that checks the schema and flags past dates, stale data and overlap with UTMB events.
+- **manage-iconic-races**: adds, updates, re-checks or removes races in `data/europe-races.json` and `data/usa-races.json`. It covers the record format, how to roll a race over to its next edition, and a validator (`scripts/validate.mjs`) that checks the schema and flags past dates, stale data and overlap with UTMB events.

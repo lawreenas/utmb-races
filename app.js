@@ -1,9 +1,9 @@
 (() => {
-  // <body data-page="utmb"> (default) or "europe": curated non-UTMB races, no UTMB refresh/cache.
+  // <body data-page="utmb"> (default), "europe" or "usa": curated non-UTMB races, no UTMB refresh/cache.
   const PAGE = document.body.dataset.page || 'utmb';
   const IS_UTMB = PAGE === 'utmb';
   const API_URL = (IS_UTMB && window.UTMB_CONFIG && window.UTMB_CONFIG.API_URL) || '';
-  const SNAPSHOT_URL = IS_UTMB ? 'data/races.json' : 'data/europe-races.json';
+  const SNAPSHOT_URL = { utmb: 'data/races.json', europe: 'data/europe-races.json', usa: 'data/usa-races.json' }[PAGE];
   const UTMB_URL = 'https://api.utmb.world/search/races?lang=en&limit=300';
   const LS_KEY = 'utmb-races:cache:v1';
   const LIKES_KEY = 'utmb-races:likes:v1';
@@ -98,6 +98,8 @@
         event,
         race: rest.join(' - '),
         date: parseDate(r.startDate),
+        regOpens: parseDate(r.registrationOpens),
+        regCloses: parseDate(r.registrationCloses),
         country: parts.length ? parts[parts.length - 1] : '',
         place: parts.slice(0, -1).join(', '),
         status: r.status || 'unknown',
@@ -118,6 +120,8 @@
       }
       r.country = r.country || 'Unknown';
       r.continent = continentOf(r.country);
+      // The location dropdown filters by country, or by state on the USA page.
+      r.region = (PAGE === 'usa' && r.place.split(', ').pop()) || r.country;
       r.search = [r.event, r.race, r.place, r.country, r.continent, r.series].join(' ').toLowerCase();
     });
     return out;
@@ -252,9 +256,9 @@
 
   function buildCountries() {
     const pool = filters.continent.length ? races.filter((r) => filters.continent.includes(r.continent)) : races;
-    const countries = [...new Set(pool.map((r) => r.country))].sort();
+    const countries = [...new Set(pool.map((r) => r.region))].sort();
     if (filters.country && !countries.includes(filters.country)) filters.country = '';
-    $('country').innerHTML = '<option value="">All countries</option>' +
+    $('country').innerHTML = `<option value="">${PAGE === 'usa' ? 'All states' : 'All countries'}</option>` +
       countries.map((c) => `<option ${c === filters.country ? 'selected' : ''}>${esc(c)}</option>`).join('');
   }
 
@@ -267,7 +271,7 @@
     if (f.liked && !likes.has(String(r.id))) return false;
     if (!f.past && r.date && r.date < today) return false;
     if (f.q && !f.q.toLowerCase().split(/\s+/).every((w) => r.search.includes(w))) return false;
-    if (f.country && r.country !== f.country) return false;
+    if (f.country && r.region !== f.country) return false;
     if (f.status.length && !f.status.includes(r.status)) return false;
     if (f.continent.length && !f.continent.includes(r.continent)) return false;
     if (f.category.length && !f.category.includes(r.category)) return false;
@@ -287,6 +291,7 @@
     let x = a[k], y = b[k];
     if (k === 'liked') { x = likes.has(String(a.id)) ? 0 : 1; y = likes.has(String(b.id)) ? 0 : 1; }
     if (k === 'date') { x = x ? x.getTime() : null; y = y ? y.getTime() : null; }
+    if (k === 'registration') { x = regSortKey(a); y = regSortKey(b); }
     if (k === 'category') { x = CATEGORY_ORDER.indexOf(x); y = CATEGORY_ORDER.indexOf(y); }
     if (k === 'status') { x = Object.keys(STATUS).indexOf(x); y = Object.keys(STATUS).indexOf(y); }
     if (x == null || x === '' || x === -1) return 1; // empty values last
@@ -301,6 +306,26 @@
   const humanize = (s) => s.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
   const fmtNum = (v, unit) => (v == null ? '' : `${Number(v).toLocaleString('en')} ${unit}`);
   const fmtDate = (d) => (d ? d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '—');
+
+  // Registration/application window for curated races, e.g. "1 Nov – 15 Nov 2026" or "Opens 10 Dec 2026".
+  function fmtRegistration(r) {
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const o = r.regOpens, c = r.regCloses;
+    const short = (d) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+    if (o && c) return `${o.getFullYear() === c.getFullYear() ? short(o) : fmtDate(o)} – ${fmtDate(c)}`;
+    if (o) return `${o > today ? 'Opens' : 'Opened'} ${fmtDate(o)}`;
+    if (c) return `${c >= today ? 'Until' : 'Closed'} ${fmtDate(c)}`;
+    return 'TBA';
+  }
+
+  // Soonest upcoming registration milestone first; past windows after, unknown last.
+  function regSortKey(r) {
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const next = [r.regOpens, r.regCloses].find((d) => d && d >= today);
+    if (next) return next.getTime();
+    const last = r.regCloses || r.regOpens;
+    return last ? 1e15 - last.getTime() : null;
+  }
 
   function mapLink(r) {
     const label = [r.place, r.country].filter(Boolean).join(', ');
@@ -329,6 +354,7 @@
         <td class="cat">${esc(r.category.toUpperCase())}</td>
         <td class="num stones">${r.runningStones ?? ''}</td>
         <td class="status"><span class="badge s-${esc(r.status)}">${esc(STATUS[r.status] || r.status)}</span>${r.statusNote ? `<div class="sub">${esc(r.statusNote)}</div>` : ''}</td>
+        ${IS_UTMB ? '' : `<td class="reg">${esc(fmtRegistration(r))}${r.registrationNote ? `<div class="sub">${esc(r.registrationNote)}</div>` : ''}</td>`}
       </tr>`;
     }).join('');
 
